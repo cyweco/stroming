@@ -1,0 +1,5055 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Stream>
+  <Info>
+    <ID>NLSN120</ID>
+    <Name>52.40831,3.92852</Name>
+    <Lat>52.40831</Lat>
+    <Lon>3.92852</Lon>
+    <StartDate>02/03/2026</StartDate>
+    <Duration units="days">7</Duration>
+    <SampleRate units="minutes">10</SampleRate>
+    <TimeZone>MET</TimeZone>
+  </Info>
+  <Rates>
+    <Rate>
+      <Time>02/03/2026 00:00</Time>
+      <Speed>0.2045302474</Speed>
+      <Bearing>207.1561398102</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 00:10</Time>
+      <Speed>0.1207276323</Speed>
+      <Bearing>197.0498268986</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 00:20</Time>
+      <Speed>0.0537792547</Speed>
+      <Bearing>155.178155487</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 00:30</Time>
+      <Speed>0.0825245669</Speed>
+      <Bearing>77.5096853628</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 00:40</Time>
+      <Speed>0.1623453308</Speed>
+      <Bearing>58.6116908065</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 00:50</Time>
+      <Speed>0.2481045934</Speed>
+      <Bearing>52.4201360564</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 01:00</Time>
+      <Speed>0.3224389981</Speed>
+      <Bearing>48.0112157902</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 01:10</Time>
+      <Speed>0.3898576392</Speed>
+      <Bearing>44.3941243322</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 01:20</Time>
+      <Speed>0.4584718683</Speed>
+      <Bearing>41.8499862588</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 01:30</Time>
+      <Speed>0.527855936</Speed>
+      <Bearing>39.9707595992</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 01:40</Time>
+      <Speed>0.5977774694</Speed>
+      <Bearing>38.5294621538</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 01:50</Time>
+      <Speed>0.668099675</Speed>
+      <Bearing>37.3908794254</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 02:00</Time>
+      <Speed>0.6978940893</Speed>
+      <Bearing>35.8679852209</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 02:10</Time>
+      <Speed>0.7011311512</Speed>
+      <Bearing>33.9927689687</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 02:20</Time>
+      <Speed>0.705128633</Speed>
+      <Bearing>32.135280591</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 02:30</Time>
+      <Speed>0.7098757402</Speed>
+      <Bearing>30.2992163611</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 02:40</Time>
+      <Speed>0.715359588</Speed>
+      <Bearing>28.488009876</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 02:50</Time>
+      <Speed>0.7215654023</Speed>
+      <Bearing>26.7048014446</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 03:00</Time>
+      <Speed>0.7164195289</Speed>
+      <Bearing>25.5493228681</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 03:10</Time>
+      <Speed>0.7034626393</Speed>
+      <Bearing>24.775493505</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 03:20</Time>
+      <Speed>0.6906217857</Speed>
+      <Bearing>23.9721099274</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 03:30</Time>
+      <Speed>0.677904878</Speed>
+      <Bearing>23.1377569133</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 03:40</Time>
+      <Speed>0.6653203662</Speed>
+      <Bearing>22.2709588882</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 03:50</Time>
+      <Speed>0.6528772761</Speed>
+      <Bearing>21.3701809469</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 04:00</Time>
+      <Speed>0.6351259139</Speed>
+      <Bearing>20.9183706196</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 04:10</Time>
+      <Speed>0.6137555289</Speed>
+      <Bearing>20.7746528489</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 04:20</Time>
+      <Speed>0.5923722503</Speed>
+      <Bearing>20.6204409351</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 04:30</Time>
+      <Speed>0.5709765543</Speed>
+      <Bearing>20.4545444155</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 04:40</Time>
+      <Speed>0.5495689922</Speed>
+      <Bearing>20.2755861143</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 04:50</Time>
+      <Speed>0.5281502051</Speed>
+      <Bearing>20.0819641393</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 05:00</Time>
+      <Speed>0.4911911564</Speed>
+      <Bearing>20.2393621523</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 05:10</Time>
+      <Speed>0.4438854355</Speed>
+      <Bearing>20.706799987</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 05:20</Time>
+      <Speed>0.3965991835</Speed>
+      <Bearing>21.2864028233</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 05:30</Time>
+      <Speed>0.3493474421</Speed>
+      <Bearing>22.0236551718</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 05:40</Time>
+      <Speed>0.3021546567</Speed>
+      <Bearing>22.9923293013</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 05:50</Time>
+      <Speed>0.2550633365</Speed>
+      <Bearing>24.3203302885</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 06:00</Time>
+      <Speed>0.1962018266</Speed>
+      <Bearing>28.5901257317</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 06:10</Time>
+      <Speed>0.1324498888</Speed>
+      <Bearing>39.3282864239</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 06:20</Time>
+      <Speed>0.0808221059</Speed>
+      <Bearing>66.2510738196</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 06:30</Time>
+      <Speed>0.0741432782</Speed>
+      <Bearing>120.3242908741</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 06:40</Time>
+      <Speed>0.1203012923</Speed>
+      <Bearing>153.3258734927</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 06:50</Time>
+      <Speed>0.1830086533</Speed>
+      <Bearing>166.0896082874</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 07:00</Time>
+      <Speed>0.2333718614</Speed>
+      <Bearing>176.373332384</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 07:10</Time>
+      <Speed>0.2795700055</Speed>
+      <Bearing>185.6057462827</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 07:20</Time>
+      <Speed>0.3309517089</Speed>
+      <Bearing>192.1072320336</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 07:30</Time>
+      <Speed>0.3854709361</Speed>
+      <Bearing>196.8218360254</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 07:40</Time>
+      <Speed>0.4419867722</Speed>
+      <Bearing>200.3534642092</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 07:50</Time>
+      <Speed>0.4998389043</Speed>
+      <Bearing>203.0788534466</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 08:00</Time>
+      <Speed>0.5654755194</Speed>
+      <Bearing>204.9423719708</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 08:10</Time>
+      <Speed>0.6236517369</Speed>
+      <Bearing>206.2170059346</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 08:20</Time>
+      <Speed>0.6326454088</Speed>
+      <Bearing>207.2840196706</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 08:30</Time>
+      <Speed>0.6418862486</Speed>
+      <Bearing>208.3212868396</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 08:40</Time>
+      <Speed>0.6513655013</Speed>
+      <Bearing>209.3292460075</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 08:50</Time>
+      <Speed>0.6610746551</Speed>
+      <Bearing>210.3083918327</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 09:00</Time>
+      <Speed>0.6710054538</Speed>
+      <Bearing>211.2592662267</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 09:10</Time>
+      <Speed>0.6774180143</Speed>
+      <Bearing>211.9382388114</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 09:20</Time>
+      <Speed>0.6689985287</Speed>
+      <Bearing>211.6246437834</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 09:30</Time>
+      <Speed>0.6605995821</Speed>
+      <Bearing>211.3028585104</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 09:40</Time>
+      <Speed>0.6522220093</Speed>
+      <Bearing>210.9725872571</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 09:50</Time>
+      <Speed>0.6438666869</Speed>
+      <Bearing>210.6335211598</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 10:00</Time>
+      <Speed>0.6355345352</Speed>
+      <Bearing>210.2853375847</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 10:10</Time>
+      <Speed>0.6245335422</Speed>
+      <Bearing>209.9469133763</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 10:20</Time>
+      <Speed>0.6027686647</Speed>
+      <Bearing>209.6698751162</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 10:30</Time>
+      <Speed>0.5810018929</Speed>
+      <Bearing>209.3718939994</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 10:40</Time>
+      <Speed>0.559235028</Speed>
+      <Bearing>209.0505144646</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 10:50</Time>
+      <Speed>0.5374701646</Speed>
+      <Bearing>208.7028846735</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 11:00</Time>
+      <Speed>0.5157097526</Speed>
+      <Bearing>208.3256739623</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 11:10</Time>
+      <Speed>0.4907219942</Speed>
+      <Bearing>208.0366788735</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 11:20</Time>
+      <Speed>0.4528127169</Speed>
+      <Bearing>208.2386791679</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 11:30</Time>
+      <Speed>0.4149271058</Speed>
+      <Bearing>208.4778976685</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 11:40</Time>
+      <Speed>0.3770672016</Speed>
+      <Bearing>208.7655106493</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 11:50</Time>
+      <Speed>0.339235953</Speed>
+      <Bearing>209.1176604724</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 12:00</Time>
+      <Speed>0.3014377842</Speed>
+      <Bearing>209.5585535624</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 12:10</Time>
+      <Speed>0.2535524207</Speed>
+      <Bearing>209.2456858601</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 12:20</Time>
+      <Speed>0.1662237643</Speed>
+      <Bearing>203.0810097023</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 12:30</Time>
+      <Speed>0.0847990177</Speed>
+      <Bearing>184.3520082834</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 12:40</Time>
+      <Speed>0.0547501046</Speed>
+      <Bearing>107.1484104412</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 12:50</Time>
+      <Speed>0.1227908839</Speed>
+      <Bearing>64.7819058188</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 13:00</Time>
+      <Speed>0.2084661396</Speed>
+      <Bearing>54.5782425514</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 13:10</Time>
+      <Speed>0.2929584048</Speed>
+      <Bearing>49.8744955915</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 13:20</Time>
+      <Speed>0.3634334642</Speed>
+      <Bearing>45.5466503401</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 13:30</Time>
+      <Speed>0.4354072156</Speed>
+      <Bearing>42.6347752619</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 13:40</Time>
+      <Speed>0.5082874389</Speed>
+      <Bearing>40.5525136587</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 13:50</Time>
+      <Speed>0.5817721103</Speed>
+      <Bearing>38.9940523212</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 14:00</Time>
+      <Speed>0.6556922931</Speed>
+      <Bearing>37.7860556396</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 14:10</Time>
+      <Speed>0.715677869</Speed>
+      <Bearing>36.620663645</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 14:20</Time>
+      <Speed>0.7191826315</Speed>
+      <Bearing>34.7335652566</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 14:30</Time>
+      <Speed>0.7234760239</Speed>
+      <Bearing>32.8653182989</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 14:40</Time>
+      <Speed>0.7285461943</Speed>
+      <Bearing>31.0196468425</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 14:50</Time>
+      <Speed>0.7343791301</Speed>
+      <Bearing>29.1999962623</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 15:00</Time>
+      <Speed>0.740958878</Speed>
+      <Bearing>27.409503366</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 15:10</Time>
+      <Speed>0.7440080835</Speed>
+      <Bearing>25.8511736051</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 15:20</Time>
+      <Speed>0.7303723061</Speed>
+      <Bearing>25.0899833335</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 15:30</Time>
+      <Speed>0.7168532011</Speed>
+      <Bearing>24.2993416301</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 15:40</Time>
+      <Speed>0.7034588183</Speed>
+      <Bearing>23.4778026252</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 15:50</Time>
+      <Speed>0.6901977697</Speed>
+      <Bearing>22.6238544761</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 16:00</Time>
+      <Speed>0.6770792678</Speed>
+      <Bearing>21.7359196567</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 16:10</Time>
+      <Speed>0.6622971945</Speed>
+      <Bearing>20.9731556297</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 16:20</Time>
+      <Speed>0.6403067149</Speed>
+      <Bearing>20.8333380462</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 16:30</Time>
+      <Speed>0.6183032842</Speed>
+      <Bearing>20.6834572792</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 16:40</Time>
+      <Speed>0.5962873652</Speed>
+      <Bearing>20.5223886382</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 16:50</Time>
+      <Speed>0.5742594923</Speed>
+      <Bearing>20.3488337336</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 17:00</Time>
+      <Speed>0.5522202859</Speed>
+      <Bearing>20.1612856804</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 17:10</Time>
+      <Speed>0.5249916973</Speed>
+      <Bearing>20.078198176</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 17:20</Time>
+      <Speed>0.477050086</Speed>
+      <Bearing>20.51666852</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 17:30</Time>
+      <Speed>0.4291255129</Speed>
+      <Bearing>21.0537106029</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 17:40</Time>
+      <Speed>0.3812310331</Speed>
+      <Bearing>21.7264558682</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 17:50</Time>
+      <Speed>0.3333872007</Speed>
+      <Bearing>22.5932597464</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 18:00</Time>
+      <Speed>0.2856283238</Speed>
+      <Bearing>23.7512751487</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 18:10</Time>
+      <Speed>0.2335018684</Speed>
+      <Bearing>26.0408086158</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 18:20</Time>
+      <Speed>0.1650963661</Speed>
+      <Bearing>33.8714118098</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 18:30</Time>
+      <Speed>0.103799318</Speed>
+      <Bearing>51.7377165376</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 18:40</Time>
+      <Speed>0.0714938591</Speed>
+      <Bearing>96.9085820844</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 18:50</Time>
+      <Speed>0.1015079029</Speed>
+      <Bearing>143.4623253062</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 19:00</Time>
+      <Speed>0.1624426336</Speed>
+      <Bearing>162.1192614396</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 19:10</Time>
+      <Speed>0.224756022</Speed>
+      <Bearing>171.6185888968</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 19:20</Time>
+      <Speed>0.2689365448</Speed>
+      <Bearing>182.2486351271</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 19:30</Time>
+      <Speed>0.3197082885</Speed>
+      <Bearing>189.7057553284</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 19:40</Time>
+      <Speed>0.3744218992</Speed>
+      <Bearing>195.0590849468</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 19:50</Time>
+      <Speed>0.431600393</Speed>
+      <Bearing>199.025359518</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 20:00</Time>
+      <Speed>0.4903995832</Speed>
+      <Bearing>202.0553005122</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 20:10</Time>
+      <Speed>0.5447730396</Speed>
+      <Bearing>204.1649795728</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 20:20</Time>
+      <Speed>0.5773571176</Speed>
+      <Bearing>204.934203554</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 20:30</Time>
+      <Speed>0.6099611973</Speed>
+      <Bearing>205.6215655085</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 20:40</Time>
+      <Speed>0.6335786933</Speed>
+      <Bearing>206.4368757935</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 20:50</Time>
+      <Speed>0.6438884874</Speed>
+      <Bearing>207.5051840642</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 21:00</Time>
+      <Speed>0.6544490072</Speed>
+      <Bearing>208.5399661739</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 21:10</Time>
+      <Speed>0.6652502412</Speed>
+      <Bearing>209.5420013121</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 21:20</Time>
+      <Speed>0.6762825582</Speed>
+      <Bearing>210.5121088376</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 21:30</Time>
+      <Speed>0.687536711</Speed>
+      <Bearing>211.4511382969</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 21:40</Time>
+      <Speed>0.6910196054</Speed>
+      <Bearing>211.8759515252</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 21:50</Time>
+      <Speed>0.6826030746</Speed>
+      <Bearing>211.5603334538</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 22:00</Time>
+      <Speed>0.674207764</Speed>
+      <Bearing>211.2366430649</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 22:10</Time>
+      <Speed>0.6658345178</Speed>
+      <Bearing>210.9045960521</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 22:20</Time>
+      <Speed>0.6574842214</Speed>
+      <Bearing>210.5638958795</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 22:30</Time>
+      <Speed>0.6491578032</Speed>
+      <Bearing>210.2142332103</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 22:40</Time>
+      <Speed>0.6352132242</Speed>
+      <Bearing>209.8931988847</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 22:50</Time>
+      <Speed>0.6128099641</Speed>
+      <Bearing>209.6124111779</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 23:00</Time>
+      <Speed>0.5904054981</Speed>
+      <Bearing>209.3101291705</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 23:10</Time>
+      <Speed>0.5680017331</Speed>
+      <Bearing>208.9838000571</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 23:20</Time>
+      <Speed>0.5456008909</Speed>
+      <Bearing>208.6304535392</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 23:30</Time>
+      <Speed>0.5232055754</Speed>
+      <Bearing>208.246613648</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 23:40</Time>
+      <Speed>0.4948582693</Speed>
+      <Bearing>208.0768740123</Bearing>
+    </Rate>
+    <Rate>
+      <Time>02/03/2026 23:50</Time>
+      <Speed>0.4575894599</Speed>
+      <Bearing>208.2911822464</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 00:00</Time>
+      <Speed>0.4203452083</Speed>
+      <Bearing>208.5437925977</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 00:10</Time>
+      <Speed>0.3831277308</Speed>
+      <Bearing>208.845830259</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 00:20</Time>
+      <Speed>0.3459402277</Speed>
+      <Bearing>209.2131833365</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 00:30</Time>
+      <Speed>0.3087874226</Speed>
+      <Bearing>209.6693523687</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 00:40</Time>
+      <Speed>0.2504241019</Speed>
+      <Bearing>208.4933412226</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 00:50</Time>
+      <Speed>0.1615086083</Speed>
+      <Bearing>201.7980508152</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 01:00</Time>
+      <Speed>0.0797831655</Speed>
+      <Bearing>180.3308490632</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 01:10</Time>
+      <Speed>0.0598411769</Speed>
+      <Bearing>99.1877953714</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 01:20</Time>
+      <Speed>0.1332653477</Speed>
+      <Bearing>62.8942162014</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 01:30</Time>
+      <Speed>0.2211994867</Speed>
+      <Bearing>53.6708061851</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 01:40</Time>
+      <Speed>0.3045696343</Speed>
+      <Bearing>48.776251185</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 01:50</Time>
+      <Speed>0.3792381599</Speed>
+      <Bearing>44.7362263493</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 02:00</Time>
+      <Speed>0.4552712457</Speed>
+      <Bearing>42.0335384039</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 02:10</Time>
+      <Speed>0.5321285431</Speed>
+      <Bearing>40.1072154117</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 02:20</Time>
+      <Speed>0.6095370621</Speed>
+      <Bearing>38.6684079072</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 02:30</Time>
+      <Speed>0.6873449724</Speed>
+      <Bearing>37.5546557679</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 02:40</Time>
+      <Speed>0.7356537118</Speed>
+      <Bearing>36.239130517</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 02:50</Time>
+      <Speed>0.7399075495</Speed>
+      <Bearing>34.3503442468</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 03:00</Time>
+      <Speed>0.7449724183</Speed>
+      <Bearing>32.4837478797</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 03:10</Time>
+      <Speed>0.7508340251</Speed>
+      <Bearing>30.642931483</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 03:20</Time>
+      <Speed>0.7574759777</Speed>
+      <Bearing>28.8311718294</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 03:30</Time>
+      <Speed>0.764880033</Speed>
+      <Bearing>27.0514084047</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 03:40</Time>
+      <Speed>0.7639441019</Speed>
+      <Bearing>25.7017636351</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 03:50</Time>
+      <Speed>0.7496850826</Speed>
+      <Bearing>24.935866025</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 04:00</Time>
+      <Speed>0.7355480969</Speed>
+      <Bearing>24.1397956849</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 04:10</Time>
+      <Speed>0.7215416637</Speed>
+      <Bearing>23.3120389912</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 04:20</Time>
+      <Speed>0.7076749087</Speed>
+      <Bearing>22.4510108165</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 04:30</Time>
+      <Speed>0.6939576078</Speed>
+      <Bearing>21.5550545741</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 04:40</Time>
+      <Speed>0.6767548022</Speed>
+      <Bearing>20.9459482293</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 04:50</Time>
+      <Speed>0.6541244218</Speed>
+      <Bearing>20.8042006327</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 05:00</Time>
+      <Speed>0.6314812973</Speed>
+      <Bearing>20.6521773791</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 05:10</Time>
+      <Speed>0.6088259182</Speed>
+      <Bearing>20.488721475</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 05:20</Time>
+      <Speed>0.5861588507</Speed>
+      <Bearing>20.3124958614</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 05:30</Time>
+      <Speed>0.5634807523</Speed>
+      <Bearing>20.1219470554</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 05:40</Time>
+      <Speed>0.5304325612</Speed>
+      <Bearing>20.1620078331</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 05:50</Time>
+      <Speed>0.4818508481</Speed>
+      <Bearing>20.6245787964</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 06:00</Time>
+      <Speed>0.4332904532</Speed>
+      <Bearing>21.1914732123</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 06:10</Time>
+      <Speed>0.3847661099</Speed>
+      <Bearing>21.9021302111</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 06:20</Time>
+      <Speed>0.3363010485</Speed>
+      <Bearing>22.818612375</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 06:30</Time>
+      <Speed>0.2879341149</Speed>
+      <Bearing>24.044401618</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 06:40</Time>
+      <Speed>0.2298581844</Speed>
+      <Bearing>27.1898953626</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 06:50</Time>
+      <Speed>0.1593863602</Speed>
+      <Bearing>36.1256358957</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 07:00</Time>
+      <Speed>0.0983536201</Speed>
+      <Bearing>57.4324186363</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 07:10</Time>
+      <Speed>0.0753679219</Speed>
+      <Bearing>107.7156479211</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 07:20</Time>
+      <Speed>0.1160258117</Speed>
+      <Bearing>148.464615346</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 07:30</Time>
+      <Speed>0.1818124859</Speed>
+      <Bearing>164.1816877463</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 07:40</Time>
+      <Speed>0.2408681799</Speed>
+      <Bearing>174.0310437407</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 07:50</Time>
+      <Speed>0.2876841817</Speed>
+      <Bearing>183.8968979855</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 08:00</Time>
+      <Speed>0.3406068306</Speed>
+      <Bearing>190.8618974284</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 08:10</Time>
+      <Speed>0.3972245218</Speed>
+      <Bearing>195.9043541903</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 08:20</Time>
+      <Speed>0.4561825182</Speed>
+      <Bearing>199.6702778174</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 08:30</Time>
+      <Speed>0.5166971175</Speed>
+      <Bearing>202.567077756</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 08:40</Time>
+      <Speed>0.5813128925</Speed>
+      <Bearing>204.7303174555</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 08:50</Time>
+      <Speed>0.6392748223</Speed>
+      <Bearing>206.2211495893</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 09:00</Time>
+      <Speed>0.6507709444</Speed>
+      <Bearing>207.3039406725</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 09:10</Time>
+      <Speed>0.662525326</Speed>
+      <Bearing>208.3492777365</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 09:20</Time>
+      <Speed>0.6745265599</Speed>
+      <Bearing>209.3582831845</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 09:30</Time>
+      <Speed>0.6867637671</Speed>
+      <Bearing>210.3321021002</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 09:40</Time>
+      <Speed>0.6992265886</Speed>
+      <Bearing>211.2718913078</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 09:50</Time>
+      <Speed>0.7076657579</Speed>
+      <Bearing>211.9380293989</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 10:00</Time>
+      <Speed>0.6992439152</Speed>
+      <Bearing>211.6235792508</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 10:10</Time>
+      <Speed>0.6908436345</Speed>
+      <Bearing>211.3012749155</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 10:20</Time>
+      <Speed>0.6824657536</Speed>
+      <Bearing>210.970847124</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 10:30</Time>
+      <Speed>0.6741111497</Speed>
+      <Bearing>210.6320153907</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 10:40</Time>
+      <Speed>0.6657807419</Speed>
+      <Bearing>210.2844875116</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 10:50</Time>
+      <Speed>0.6545293491</Speed>
+      <Bearing>209.9470357854</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 11:00</Time>
+      <Speed>0.6315022444</Speed>
+      <Bearing>209.6705288236</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 11:10</Time>
+      <Speed>0.608473918</Speed>
+      <Bearing>209.3729157005</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 11:20</Time>
+      <Speed>0.5854462691</Speed>
+      <Bearing>209.0516968828</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 11:30</Time>
+      <Speed>0.5624215096</Speed>
+      <Bearing>208.7039651878</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 11:40</Time>
+      <Speed>0.5394022305</Speed>
+      <Bearing>208.3263199116</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 11:50</Time>
+      <Speed>0.5136596946</Speed>
+      <Bearing>208.0389661866</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 12:00</Time>
+      <Speed>0.4770083581</Speed>
+      <Bearing>208.251932694</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 12:10</Time>
+      <Speed>0.4403817191</Speed>
+      <Bearing>208.5006359051</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 12:20</Time>
+      <Speed>0.4037819044</Speed>
+      <Bearing>208.7947584827</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 12:30</Time>
+      <Speed>0.3672118856</Speed>
+      <Bearing>209.1478221318</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 12:40</Time>
+      <Speed>0.3306759437</Speed>
+      <Bearing>209.5792954822</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 12:50</Time>
+      <Speed>0.2830243973</Speed>
+      <Bearing>209.3425238157</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 13:00</Time>
+      <Speed>0.191616783</Speed>
+      <Bearing>204.1644675195</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 13:10</Time>
+      <Speed>0.1044818713</Speed>
+      <Bearing>190.0140462288</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 13:20</Time>
+      <Speed>0.0522454774</Speed>
+      <Bearing>126.266966034</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 13:30</Time>
+      <Speed>0.1103846198</Speed>
+      <Bearing>68.1252763852</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 13:40</Time>
+      <Speed>0.1982684757</Speed>
+      <Bearing>55.1812201685</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 13:50</Time>
+      <Speed>0.2868788396</Speed>
+      <Bearing>49.7897264743</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 14:00</Time>
+      <Speed>0.3648933075</Speed>
+      <Bearing>45.2799046184</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 14:10</Time>
+      <Speed>0.4444705148</Speed>
+      <Bearing>42.3694785221</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 14:20</Time>
+      <Speed>0.5249472518</Speed>
+      <Bearing>40.3462862819</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 14:30</Time>
+      <Speed>0.6060060513</Speed>
+      <Bearing>38.8623615659</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 14:40</Time>
+      <Speed>0.6874770718</Speed>
+      <Bearing>37.7293793978</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 14:50</Time>
+      <Speed>0.7537136634</Speed>
+      <Bearing>36.6178673762</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 15:00</Time>
+      <Speed>0.7583766253</Speed>
+      <Bearing>34.7198393474</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 15:10</Time>
+      <Speed>0.7638776579</Speed>
+      <Bearing>32.8456582208</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 15:20</Time>
+      <Speed>0.770200957</Speed>
+      <Bearing>30.9988942948</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 15:30</Time>
+      <Speed>0.7773285917</Speed>
+      <Bearing>29.1827844163</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 15:40</Time>
+      <Speed>0.7852407759</Speed>
+      <Bearing>27.4002103059</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 15:50</Time>
+      <Speed>0.7891238555</Speed>
+      <Bearing>25.8517060594</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 16:00</Time>
+      <Speed>0.7742085575</Speed>
+      <Bearing>25.0927311129</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 16:10</Time>
+      <Speed>0.7594173055</Speed>
+      <Bearing>24.303484389</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 16:20</Time>
+      <Speed>0.7447588468</Speed>
+      <Bearing>23.4824163587</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 16:30</Time>
+      <Speed>0.7302425628</Speed>
+      <Bearing>22.6279008626</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 16:40</Time>
+      <Speed>0.7158785165</Speed>
+      <Bearing>21.7382345724</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 16:50</Time>
+      <Speed>0.6998553866</Speed>
+      <Bearing>20.9731555142</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 17:00</Time>
+      <Speed>0.6766039409</Speed>
+      <Bearing>20.8333379225</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 17:10</Time>
+      <Speed>0.6533397758</Speed>
+      <Bearing>20.6834571464</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 17:20</Time>
+      <Speed>0.6300633801</Speed>
+      <Bearing>20.5223884954</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 17:30</Time>
+      <Speed>0.606775318</Speed>
+      <Bearing>20.3488335794</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 17:40</Time>
+      <Speed>0.5834762449</Speed>
+      <Bearing>20.1612855136</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 17:50</Time>
+      <Speed>0.5549851154</Speed>
+      <Bearing>20.0807766382</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 18:00</Time>
+      <Speed>0.5057711226</Speed>
+      <Bearing>20.5321279624</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 18:10</Time>
+      <Speed>0.4565781415</Speed>
+      <Bearing>21.0813413399</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 18:20</Time>
+      <Speed>0.4074201593</Speed>
+      <Bearing>21.7638120372</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 18:30</Time>
+      <Speed>0.3583188335</Speed>
+      <Bearing>22.6342414196</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 18:40</Time>
+      <Speed>0.3093095521</Speed>
+      <Bearing>23.7817676026</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 18:50</Time>
+      <Speed>0.2550258458</Speed>
+      <Bearing>26.0195453878</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 19:00</Time>
+      <Speed>0.1808857396</Speed>
+      <Bearing>33.6608388031</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 19:10</Time>
+      <Speed>0.1141010546</Speed>
+      <Bearing>50.9670576766</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 19:20</Time>
+      <Speed>0.077298711</Speed>
+      <Bearing>95.1382125904</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 19:30</Time>
+      <Speed>0.1078263398</Speed>
+      <Bearing>142.7082147063</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 19:40</Time>
+      <Speed>0.1732400798</Speed>
+      <Bearing>161.9578780785</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 19:50</Time>
+      <Speed>0.2402123512</Speed>
+      <Bearing>171.5880782885</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 20:00</Time>
+      <Speed>0.2863333278</Speed>
+      <Bearing>182.1423868639</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 20:10</Time>
+      <Speed>0.3394165855</Speed>
+      <Bearing>189.5963219273</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 20:20</Time>
+      <Speed>0.3966992674</Speed>
+      <Bearing>194.9733975006</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 20:30</Time>
+      <Speed>0.4566231057</Speed>
+      <Bearing>198.9708703648</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 20:40</Time>
+      <Speed>0.5182899783</Speed>
+      <Bearing>202.0320528704</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 20:50</Time>
+      <Speed>0.5743553266</Speed>
+      <Bearing>204.1725704526</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 21:00</Time>
+      <Speed>0.6036160717</Speed>
+      <Bearing>204.9854292842</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 21:10</Time>
+      <Speed>0.6329085248</Speed>
+      <Bearing>205.7234533488</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 21:20</Time>
+      <Speed>0.6522202053</Speed>
+      <Bearing>206.6643690508</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 21:30</Time>
+      <Speed>0.6650848431</Speed>
+      <Bearing>207.7380986921</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 21:40</Time>
+      <Speed>0.6782081403</Speed>
+      <Bearing>208.7711951411</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 21:50</Time>
+      <Speed>0.6915776085</Speed>
+      <Bearing>209.7651663774</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 22:00</Time>
+      <Speed>0.7051814448</Speed>
+      <Bearing>210.7215121039</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 22:10</Time>
+      <Speed>0.7190085074</Speed>
+      <Bearing>211.6417136841</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 22:20</Time>
+      <Speed>0.7195404452</Speed>
+      <Bearing>211.812896342</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 22:30</Time>
+      <Speed>0.7111261472</Speed>
+      <Bearing>211.4949948783</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 22:40</Time>
+      <Speed>0.7027342581</Speed>
+      <Bearing>211.1692967088</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 22:50</Time>
+      <Speed>0.6943656321</Speed>
+      <Bearing>210.8355405675</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 23:00</Time>
+      <Speed>0.686021163</Speed>
+      <Bearing>210.4934546361</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 23:10</Time>
+      <Speed>0.6777017858</Speed>
+      <Bearing>210.1427560939</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 23:20</Time>
+      <Speed>0.6601837381</Speed>
+      <Bearing>209.8389860832</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 23:30</Time>
+      <Speed>0.636519834</Speed>
+      <Bearing>209.5545350234</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 23:40</Time>
+      <Speed>0.6128557918</Speed>
+      <Bearing>209.2479378447</Bearing>
+    </Rate>
+    <Rate>
+      <Time>03/03/2026 23:50</Time>
+      <Speed>0.5891936816</Speed>
+      <Bearing>208.9165182426</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 00:00</Time>
+      <Speed>0.5655359274</Speed>
+      <Bearing>208.5571543145</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 00:10</Time>
+      <Speed>0.5418853602</Speed>
+      <Bearing>208.1661822922</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 00:20</Time>
+      <Speed>0.5108117234</Speed>
+      <Bearing>208.123550688</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 00:30</Time>
+      <Speed>0.4748043358</Speed>
+      <Bearing>208.3546853614</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 00:40</Time>
+      <Speed>0.4388229581</Speed>
+      <Bearing>208.6240345629</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 00:50</Time>
+      <Speed>0.4028700375</Speed>
+      <Bearing>208.9417895652</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 01:00</Time>
+      <Speed>0.3669489764</Speed>
+      <Bearing>209.3221113984</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 01:10</Time>
+      <Speed>0.3310646478</Speed>
+      <Bearing>209.7852672982</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 01:20</Time>
+      <Speed>0.260314471</Speed>
+      <Bearing>207.8852930904</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 01:30</Time>
+      <Speed>0.1677527133</Speed>
+      <Bearing>201.2185247277</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 01:40</Time>
+      <Speed>0.0826246386</Speed>
+      <Bearing>179.7624657433</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 01:50</Time>
+      <Speed>0.0620499335</Speed>
+      <Bearing>98.1712993589</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 02:00</Time>
+      <Speed>0.1387085994</Speed>
+      <Bearing>62.040334934</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 02:10</Time>
+      <Speed>0.2302726734</Speed>
+      <Bearing>52.8899124108</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 02:20</Time>
+      <Speed>0.3162760901</Speed>
+      <Bearing>47.6209750864</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 02:30</Time>
+      <Speed>0.3988570052</Speed>
+      <Bearing>43.8380286311</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 02:40</Time>
+      <Speed>0.4826801008</Speed>
+      <Bearing>41.3593292787</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 02:50</Time>
+      <Speed>0.5672405359</Speed>
+      <Bearing>39.616332922</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 03:00</Time>
+      <Speed>0.6522913179</Speed>
+      <Bearing>38.3266008083</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 03:10</Time>
+      <Speed>0.7376980211</Speed>
+      <Bearing>37.3350542532</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 03:20</Time>
+      <Speed>0.774879866</Speed>
+      <Bearing>35.8524100013</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 03:30</Time>
+      <Speed>0.7804738259</Speed>
+      <Bearing>33.9593279978</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 03:40</Time>
+      <Speed>0.7869239249</Speed>
+      <Bearing>32.0938704743</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 03:50</Time>
+      <Speed>0.7942114788</Speed>
+      <Bearing>30.2593825995</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 04:00</Time>
+      <Speed>0.8023158227</Speed>
+      <Bearing>28.4588434052</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 04:10</Time>
+      <Speed>0.8112146105</Speed>
+      <Bearing>26.6948521897</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 04:20</Time>
+      <Speed>0.8056257704</Speed>
+      <Bearing>25.552350849</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 04:30</Time>
+      <Speed>0.7901155797</Speed>
+      <Bearing>24.7823271267</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 04:40</Time>
+      <Speed>0.7747367139</Speed>
+      <Bearing>23.9810241874</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 04:50</Time>
+      <Speed>0.7594985333</Speed>
+      <Bearing>23.1468109827</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 05:00</Time>
+      <Speed>0.7444110899</Speed>
+      <Bearing>22.2779741488</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 05:10</Time>
+      <Speed>0.7294851796</Speed>
+      <Bearing>21.372717382</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 05:20</Time>
+      <Speed>0.7092334726</Speed>
+      <Bearing>20.9183703799</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 05:30</Time>
+      <Speed>0.685341335</Speed>
+      <Bearing>20.774652592</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 05:40</Time>
+      <Speed>0.6614367871</Speed>
+      <Bearing>20.6204406591</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 05:50</Time>
+      <Speed>0.63752036</Speed>
+      <Bearing>20.4545441182</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 06:00</Time>
+      <Speed>0.6135926685</Speed>
+      <Bearing>20.2755857932</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 06:10</Time>
+      <Speed>0.589654428</Speed>
+      <Bearing>20.0819637913</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 06:20</Time>
+      <Speed>0.5501592361</Speed>
+      <Bearing>20.2548908396</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 06:30</Time>
+      <Speed>0.5003117302</Speed>
+      <Bearing>20.7478561475</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 06:40</Time>
+      <Speed>0.4504923384</Speed>
+      <Bearing>21.3504836855</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 06:50</Time>
+      <Speed>0.4007181188</Speed>
+      <Bearing>22.1035893857</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 07:00</Time>
+      <Speed>0.3510157938</Speed>
+      <Bearing>23.0709701313</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 07:10</Time>
+      <Speed>0.3014296733</Speed>
+      <Bearing>24.3580659288</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 07:20</Time>
+      <Speed>0.2346266633</Speed>
+      <Bearing>28.4364514621</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 07:30</Time>
+      <Speed>0.1595514228</Speed>
+      <Bearing>38.6008643835</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 07:40</Time>
+      <Speed>0.0973490407</Speed>
+      <Bearing>63.7970385861</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 07:50</Time>
+      <Speed>0.0845600841</Speed>
+      <Bearing>117.3138255277</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 08:00</Time>
+      <Speed>0.1360794306</Speed>
+      <Bearing>152.4668755783</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 08:10</Time>
+      <Speed>0.2088509628</Speed>
+      <Bearing>165.9616524359</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 08:20</Time>
+      <Speed>0.2657311635</Speed>
+      <Bearing>176.2249162622</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 08:30</Time>
+      <Speed>0.3161377581</Speed>
+      <Bearing>185.3794575081</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 08:40</Time>
+      <Speed>0.3723722466</Speed>
+      <Bearing>191.9034468874</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 08:50</Time>
+      <Speed>0.432186685</Speed>
+      <Bearing>196.6744989812</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 09:00</Time>
+      <Speed>0.4943016001</Speed>
+      <Bearing>200.2697231762</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 09:10</Time>
+      <Speed>0.5579655841</Speed>
+      <Bearing>203.0560389174</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 09:20</Time>
+      <Speed>0.615248343</Speed>
+      <Bearing>204.9781426397</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 09:30</Time>
+      <Speed>0.6562745129</Speed>
+      <Bearing>206.3369355903</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 09:40</Time>
+      <Speed>0.6702990614</Speed>
+      <Bearing>207.4300369372</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 09:50</Time>
+      <Speed>0.6845915038</Speed>
+      <Bearing>208.478444343</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 10:00</Time>
+      <Speed>0.6991378078</Speed>
+      <Bearing>209.4840651703</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 10:10</Time>
+      <Speed>0.7139248089</Speed>
+      <Bearing>210.4487698783</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 10:20</Time>
+      <Speed>0.7289401679</Speed>
+      <Bearing>211.3743822963</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 10:30</Time>
+      <Speed>0.7370496508</Speed>
+      <Bearing>211.9066465823</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 10:40</Time>
+      <Speed>0.7286276744</Speed>
+      <Bearing>211.5906692434</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 10:50</Time>
+      <Speed>0.7202283648</Speed>
+      <Bearing>211.2671228568</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 11:00</Time>
+      <Speed>0.7118525662</Speed>
+      <Bearing>210.9357604795</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 11:10</Time>
+      <Speed>0.7035011603</Speed>
+      <Bearing>210.5963255078</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 11:20</Time>
+      <Speed>0.695175069</Speed>
+      <Bearing>210.2485512837</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 11:30</Time>
+      <Speed>0.6820761135</Speed>
+      <Bearing>209.9204366728</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 11:40</Time>
+      <Speed>0.6577874981</Speed>
+      <Bearing>209.6423929804</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 11:50</Time>
+      <Speed>0.6334985194</Speed>
+      <Bearing>209.3428573941</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 12:00</Time>
+      <Speed>0.6092112052</Speed>
+      <Bearing>209.0192515769</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 12:10</Time>
+      <Speed>0.5849279213</Speed>
+      <Bearing>208.6685709587</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 12:20</Time>
+      <Speed>0.560651445</Speed>
+      <Bearing>208.2872936683</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 12:30</Time>
+      <Speed>0.533041368</Speed>
+      <Bearing>208.0619977008</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 12:40</Time>
+      <Speed>0.4976496373</Speed>
+      <Bearing>208.2879410057</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 12:50</Time>
+      <Speed>0.4622838427</Speed>
+      <Bearing>208.5487516888</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 13:00</Time>
+      <Speed>0.4269462375</Speed>
+      <Bearing>208.8530508947</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 13:10</Time>
+      <Speed>0.391639885</Speed>
+      <Bearing>209.2125510176</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 13:20</Time>
+      <Speed>0.3563690572</Speed>
+      <Bearing>209.6435740233</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 13:30</Time>
+      <Speed>0.3028761236</Speed>
+      <Bearing>209.1040411596</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 13:40</Time>
+      <Speed>0.2076062246</Speed>
+      <Bearing>204.3279359721</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 13:50</Time>
+      <Speed>0.1161069785</Speed>
+      <Bearing>191.7839133054</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 14:00</Time>
+      <Speed>0.0538980823</Speed>
+      <Bearing>134.9830096222</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 14:10</Time>
+      <Speed>0.1067823895</Speed>
+      <Bearing>69.4361122006</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 14:20</Time>
+      <Speed>0.1974914911</Speed>
+      <Bearing>55.0399466224</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 14:30</Time>
+      <Speed>0.2892481656</Speed>
+      <Bearing>49.1086509282</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 14:40</Time>
+      <Speed>0.3750220603</Speed>
+      <Bearing>44.6649091189</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 14:50</Time>
+      <Speed>0.4623107701</Speed>
+      <Bearing>41.8851704258</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 15:00</Time>
+      <Speed>0.5504431128</Speed>
+      <Bearing>39.9912323097</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 15:10</Time>
+      <Speed>0.6391124601</Speed>
+      <Bearing>38.6212383011</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 15:20</Time>
+      <Speed>0.7281598264</Speed>
+      <Bearing>37.5857488692</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 15:30</Time>
+      <Speed>0.7922653502</Speed>
+      <Bearing>36.4233811215</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 15:40</Time>
+      <Speed>0.7981753402</Speed>
+      <Bearing>34.5181853126</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 15:50</Time>
+      <Speed>0.804970935</Speed>
+      <Bearing>32.6417311736</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 16:00</Time>
+      <Speed>0.8126321245</Speed>
+      <Bearing>30.7973806228</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 16:10</Time>
+      <Speed>0.8211368678</Speed>
+      <Bearing>28.9881134944</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 16:20</Time>
+      <Speed>0.8304614131</Speed>
+      <Bearing>27.2165152806</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 16:30</Time>
+      <Speed>0.8325840877</Speed>
+      <Bearing>25.7778306475</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 16:40</Time>
+      <Speed>0.8164028708</Speed>
+      <Bearing>25.0178044299</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 16:50</Time>
+      <Speed>0.8003539831</Speed>
+      <Bearing>24.2266175903</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 17:00</Time>
+      <Speed>0.784446935</Speed>
+      <Bearing>23.4026169412</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 17:10</Time>
+      <Speed>0.7686919507</Speed>
+      <Bearing>22.5440622946</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 17:20</Time>
+      <Speed>0.7531000229</Speed>
+      <Bearing>21.6491251476</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 17:30</Time>
+      <Speed>0.734937618</Speed>
+      <Bearing>20.9595975448</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 17:40</Time>
+      <Speed>0.7104247882</Speed>
+      <Bearing>20.8188198926</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 17:50</Time>
+      <Speed>0.6858995189</Speed>
+      <Bearing>20.6678735572</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 18:00</Time>
+      <Speed>0.661362332</Speed>
+      <Bearing>20.5056178391</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 18:10</Time>
+      <Speed>0.6368138306</Speed>
+      <Bearing>20.3307351905</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 18:20</Time>
+      <Speed>0.6122547154</Speed>
+      <Bearing>20.1416956487</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 18:30</Time>
+      <Speed>0.5799089085</Speed>
+      <Bearing>20.1257254215</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 18:40</Time>
+      <Speed>0.5294254085</Speed>
+      <Bearing>20.5970816813</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 18:50</Time>
+      <Speed>0.478968159</Speed>
+      <Bearing>21.1683316943</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 19:00</Time>
+      <Speed>0.4285526579</Speed>
+      <Bearing>21.8746909865</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 19:10</Time>
+      <Speed>0.3782026586</Speed>
+      <Bearing>22.7700208206</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 19:20</Time>
+      <Speed>0.3279564728</Speed>
+      <Bearing>23.9409373227</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 19:30</Time>
+      <Speed>0.2683966777</Speed>
+      <Bearing>26.5481326309</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 19:40</Time>
+      <Speed>0.1889453223</Speed>
+      <Bearing>34.5768001102</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 19:50</Time>
+      <Speed>0.1181652074</Speed>
+      <Bearing>53.0896006561</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 20:00</Time>
+      <Speed>0.082864085</Speed>
+      <Bearing>99.5298407536</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 20:10</Time>
+      <Speed>0.1202178485</Speed>
+      <Bearing>145.0059367842</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 20:20</Time>
+      <Speed>0.1917351157</Speed>
+      <Bearing>162.9705289947</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 20:30</Time>
+      <Speed>0.2600147393</Speed>
+      <Bearing>172.7791426353</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 20:40</Time>
+      <Speed>0.308989098</Speed>
+      <Bearing>182.9116098101</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 20:50</Time>
+      <Speed>0.3649315881</Speed>
+      <Bearing>190.117564712</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 21:00</Time>
+      <Speed>0.4251220534</Speed>
+      <Bearing>195.352369379</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 21:10</Time>
+      <Speed>0.4880103025</Speed>
+      <Bearing>199.2675094549</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 21:20</Time>
+      <Speed>0.552693102</Speed>
+      <Bearing>202.2803758937</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 21:30</Time>
+      <Speed>0.6063433486</Speed>
+      <Bearing>204.2718684493</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 21:40</Time>
+      <Speed>0.6317379731</Speed>
+      <Bearing>205.1309785643</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 21:50</Time>
+      <Speed>0.6571785749</Speed>
+      <Bearing>205.9240346082</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 22:00</Time>
+      <Speed>0.6733900347</Speed>
+      <Bearing>207.0056084273</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 22:10</Time>
+      <Speed>0.6888391624</Speed>
+      <Bearing>208.076246366</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 22:20</Time>
+      <Speed>0.7045522434</Speed>
+      <Bearing>209.1000045933</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 22:30</Time>
+      <Speed>0.7205145216</Speed>
+      <Bearing>210.0791723747</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 22:40</Time>
+      <Speed>0.7367122615</Speed>
+      <Bearing>211.015958322</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 22:50</Time>
+      <Speed>0.7531326842</Speed>
+      <Bearing>211.9124843291</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 23:00</Time>
+      <Speed>0.7471985292</Speed>
+      <Bearing>211.7175901416</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 23:10</Time>
+      <Speed>0.7387892288</Speed>
+      <Bearing>211.3968319454</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 23:20</Time>
+      <Speed>0.7304036126</Speed>
+      <Bearing>211.0685116135</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 23:30</Time>
+      <Speed>0.7220425476</Speed>
+      <Bearing>210.7323876038</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 23:40</Time>
+      <Speed>0.7137069391</Speed>
+      <Bearing>210.3882092135</Bearing>
+    </Rate>
+    <Rate>
+      <Time>04/03/2026 23:50</Time>
+      <Speed>0.7053977327</Speed>
+      <Bearing>210.0357162251</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 00:00</Time>
+      <Speed>0.6821378647</Speed>
+      <Bearing>209.7562765806</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 00:10</Time>
+      <Speed>0.6572145118</Speed>
+      <Bearing>209.4658072297</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 00:20</Time>
+      <Speed>0.632292347</Speed>
+      <Bearing>209.1522630845</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 00:30</Time>
+      <Speed>0.6073736486</Speed>
+      <Bearing>208.8127973154</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 00:40</Time>
+      <Speed>0.5824610866</Speed>
+      <Bearing>208.444078713</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 00:50</Time>
+      <Speed>0.5575578095</Speed>
+      <Bearing>208.0421850836</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 01:00</Time>
+      <Speed>0.5237767911</Speed>
+      <Bearing>208.1980606414</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 01:10</Time>
+      <Speed>0.4890331452</Speed>
+      <Bearing>208.4481020269</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 01:20</Time>
+      <Speed>0.4543172568</Speed>
+      <Bearing>208.7366550585</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 01:30</Time>
+      <Speed>0.4196318296</Speed>
+      <Bearing>209.0732260754</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 01:40</Time>
+      <Speed>0.3849805374</Speed>
+      <Bearing>209.4707223729</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 01:50</Time>
+      <Speed>0.3503685004</Speed>
+      <Bearing>209.9471175959</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 02:00</Time>
+      <Speed>0.2589319735</Speed>
+      <Bearing>206.9001635054</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 02:10</Time>
+      <Speed>0.1630307386</Speed>
+      <Bearing>199.5557722403</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 02:20</Time>
+      <Speed>0.0767116453</Speed>
+      <Bearing>173.9909458064</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 02:30</Time>
+      <Speed>0.0706608629</Speed>
+      <Bearing>89.1124927607</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 02:40</Time>
+      <Speed>0.1547065208</Speed>
+      <Bearing>59.4966021964</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 02:50</Time>
+      <Speed>0.2504763183</Speed>
+      <Bearing>51.475613814</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 03:00</Time>
+      <Speed>0.3400662527</Speed>
+      <Bearing>46.0514510527</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 03:10</Time>
+      <Speed>0.4306857169</Speed>
+      <Bearing>42.7301485041</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 03:20</Time>
+      <Speed>0.5223498764</Speed>
+      <Bearing>40.5679093839</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 03:30</Time>
+      <Speed>0.6146373213</Speed>
+      <Bearing>39.0527720407</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 03:40</Time>
+      <Speed>0.7073440039</Speed>
+      <Bearing>37.9339916267</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 03:50</Time>
+      <Speed>0.8003595366</Speed>
+      <Bearing>37.0750211987</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 04:00</Time>
+      <Speed>0.8152296061</Speed>
+      <Bearing>35.2723921145</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 04:10</Time>
+      <Speed>0.8222731102</Speed>
+      <Bearing>33.3809241057</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 04:20</Time>
+      <Speed>0.8302139169</Speed>
+      <Bearing>31.5223291241</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 04:30</Time>
+      <Speed>0.8390287697</Speed>
+      <Bearing>29.6996361892</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 04:40</Time>
+      <Speed>0.8486926315</Speed>
+      <Bearing>27.9154657095</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 04:50</Time>
+      <Speed>0.8591790268</Speed>
+      <Bearing>26.1720273354</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 05:00</Time>
+      <Speed>0.8450891822</Speed>
+      <Bearing>25.3263595427</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 05:10</Time>
+      <Speed>0.8283456024</Speed>
+      <Bearing>24.5485163327</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 05:20</Time>
+      <Speed>0.8117439233</Speed>
+      <Bearing>23.7381635763</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 05:30</Time>
+      <Speed>0.7952944518</Speed>
+      <Bearing>22.8935477774</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 05:40</Time>
+      <Speed>0.7790082815</Speed>
+      <Bearing>22.0128222926</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 05:50</Time>
+      <Speed>0.7628973543</Speed>
+      <Bearing>21.0940461136</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 06:00</Time>
+      <Speed>0.73866831</Speed>
+      <Bearing>20.8762925236</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 06:10</Time>
+      <Speed>0.7135141472</Speed>
+      <Bearing>20.7295416659</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 06:20</Time>
+      <Speed>0.6883479744</Speed>
+      <Bearing>20.5719571851</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 06:30</Time>
+      <Speed>0.663170375</Speed>
+      <Bearing>20.4022961152</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 06:40</Time>
+      <Speed>0.6379820252</Speed>
+      <Bearing>20.2191182462</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 06:50</Time>
+      <Speed>0.612783713</Speed>
+      <Bearing>20.0207454859</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 07:00</Time>
+      <Speed>0.5642461958</Speed>
+      <Bearing>20.4029096179</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 07:10</Time>
+      <Speed>0.5131386873</Speed>
+      <Bearing>20.9358087814</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 07:20</Time>
+      <Speed>0.4620682886</Speed>
+      <Bearing>21.5871404514</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 07:30</Time>
+      <Speed>0.41105541</Speed>
+      <Bearing>22.4009234814</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 07:40</Time>
+      <Speed>0.3601320069</Speed>
+      <Bearing>23.4458953787</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 07:50</Time>
+      <Speed>0.3093510171</Speed>
+      <Bearing>24.8354938314</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 08:00</Time>
+      <Speed>0.2289883911</Speed>
+      <Bearing>30.6210972096</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 08:10</Time>
+      <Speed>0.1505728103</Speed>
+      <Bearing>43.3364383342</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 08:20</Time>
+      <Speed>0.0926433593</Speed>
+      <Bearing>76.3280311406</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 08:30</Time>
+      <Speed>0.1010478866</Speed>
+      <Bearing>130.6318148485</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 08:40</Time>
+      <Speed>0.1661294391</Speed>
+      <Bearing>157.5880365675</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 08:50</Time>
+      <Speed>0.2465582005</Speed>
+      <Bearing>168.3052315291</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 09:00</Time>
+      <Speed>0.2967856898</Speed>
+      <Bearing>179.2344563555</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 09:10</Time>
+      <Speed>0.3514699218</Speed>
+      <Bearing>187.4719434046</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 09:20</Time>
+      <Speed>0.4114554861</Speed>
+      <Bearing>193.4080671836</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 09:30</Time>
+      <Speed>0.4747572268</Speed>
+      <Bearing>197.8023279096</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 09:40</Time>
+      <Speed>0.5402283639</Speed>
+      <Bearing>201.1502852147</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 09:50</Time>
+      <Speed>0.6071833075</Speed>
+      <Bearing>203.7695091645</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 10:00</Time>
+      <Speed>0.6458623505</Speed>
+      <Bearing>205.2394449475</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 10:10</Time>
+      <Speed>0.6737761826</Speed>
+      <Bearing>206.4555055787</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 10:20</Time>
+      <Speed>0.6903315338</Speed>
+      <Bearing>207.5566190111</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 10:30</Time>
+      <Speed>0.7071638352</Speed>
+      <Bearing>208.6062418062</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 10:40</Time>
+      <Speed>0.7242564551</Speed>
+      <Bearing>209.6071357126</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 10:50</Time>
+      <Speed>0.7415940137</Speed>
+      <Bearing>210.5619418412</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 11:00</Time>
+      <Speed>0.7591622937</Speed>
+      <Bearing>211.4731763101</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 11:10</Time>
+      <Speed>0.7664332096</Speed>
+      <Bearing>211.8750394446</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 11:20</Time>
+      <Speed>0.7580113121</Speed>
+      <Bearing>211.5576506291</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 11:30</Time>
+      <Speed>0.7496131872</Speed>
+      <Bearing>211.2329583322</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 11:40</Time>
+      <Speed>0.7412396849</Speed>
+      <Bearing>210.9007355068</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 11:50</Time>
+      <Speed>0.7328916911</Speed>
+      <Bearing>210.5607467643</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 12:00</Time>
+      <Speed>0.7245701303</Speed>
+      <Bearing>210.2127480654</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 12:10</Time>
+      <Speed>0.7093705305</Speed>
+      <Bearing>209.8937339692</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 12:20</Time>
+      <Speed>0.6838205491</Speed>
+      <Bearing>209.6140664762</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 12:30</Time>
+      <Speed>0.6582710841</Speed>
+      <Bearing>209.3125238996</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 12:40</Time>
+      <Speed>0.6326217254</Speed>
+      <Bearing>208.986445935</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 12:50</Time>
+      <Speed>0.6067683719</Speed>
+      <Bearing>208.6327287037</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 13:00</Time>
+      <Speed>0.5809554668</Speed>
+      <Bearing>208.2477477243</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 13:10</Time>
+      <Speed>0.5516908765</Speed>
+      <Bearing>208.0868682592</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 13:20</Time>
+      <Speed>0.5171921068</Speed>
+      <Bearing>208.3241542327</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 13:30</Time>
+      <Speed>0.482688198</Speed>
+      <Bearing>208.5951184813</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 13:40</Time>
+      <Speed>0.4481814588</Speed>
+      <Bearing>208.9075533281</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 13:50</Time>
+      <Speed>0.4136749697</Speed>
+      <Bearing>209.2718500112</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 14:00</Time>
+      <Speed>0.3791729344</Speed>
+      <Bearing>209.7021775681</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 14:10</Time>
+      <Speed>0.3185328482</Speed>
+      <Bearing>208.8927012403</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 14:20</Time>
+      <Speed>0.2195594394</Speed>
+      <Bearing>204.3677343967</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 14:30</Time>
+      <Speed>0.1241953052</Speed>
+      <Bearing>192.6932717355</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 14:40</Time>
+      <Speed>0.0555872632</Speed>
+      <Bearing>139.6498273674</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 14:50</Time>
+      <Speed>0.1057126298</Speed>
+      <Bearing>69.8646737278</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 15:00</Time>
+      <Speed>0.1991294521</Speed>
+      <Bearing>54.6886953215</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 15:10</Time>
+      <Speed>0.2940439963</Speed>
+      <Bearing>48.4234128067</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 15:20</Time>
+      <Speed>0.3860654559</Speed>
+      <Bearing>44.1192009528</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 15:30</Time>
+      <Speed>0.4793331096</Speed>
+      <Bearing>41.4812729339</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 15:40</Time>
+      <Speed>0.5731939117</Speed>
+      <Bearing>39.7052269674</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 15:50</Time>
+      <Speed>0.6673589627</Speed>
+      <Bearing>38.4297268278</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 16:00</Time>
+      <Speed>0.7616815685</Speed>
+      <Bearing>37.4697927133</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 16:10</Time>
+      <Speed>0.8205978632</Speed>
+      <Bearing>36.2284211192</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 16:20</Time>
+      <Speed>0.8269399797</Speed>
+      <Bearing>34.3201500564</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 16:30</Time>
+      <Speed>0.8341698998</Speed>
+      <Bearing>32.4440961911</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 16:40</Time>
+      <Speed>0.842262774</Speed>
+      <Bearing>30.6032984815</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 16:50</Time>
+      <Speed>0.8511920235</Speed>
+      <Bearing>28.800395005</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 17:00</Time>
+      <Speed>0.8609296843</Speed>
+      <Bearing>27.0376196987</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 17:10</Time>
+      <Speed>0.8600796927</Speed>
+      <Bearing>25.7037332016</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 17:20</Time>
+      <Speed>0.8425227716</Speed>
+      <Bearing>24.9417245095</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 17:30</Time>
+      <Speed>0.8251365614</Speed>
+      <Bearing>24.1479267446</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 17:40</Time>
+      <Speed>0.8079307854</Speed>
+      <Bearing>23.3206479422</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 17:50</Time>
+      <Speed>0.790915895</Speed>
+      <Bearing>22.4581076061</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 18:00</Time>
+      <Speed>0.7741031252</Speed>
+      <Bearing>21.558435609</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 18:10</Time>
+      <Speed>0.7538328045</Speed>
+      <Bearing>20.9459479171</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 18:20</Time>
+      <Speed>0.7281349911</Speed>
+      <Bearing>20.8042002982</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 18:30</Time>
+      <Speed>0.7024572562</Speed>
+      <Bearing>20.65217702</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 18:40</Time>
+      <Speed>0.6768001345</Speed>
+      <Bearing>20.4887210883</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 18:50</Time>
+      <Speed>0.651164244</Speed>
+      <Bearing>20.312495444</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 19:00</Time>
+      <Speed>0.6255503029</Speed>
+      <Bearing>20.1219466034</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 19:10</Time>
+      <Speed>0.589587497</Speed>
+      <Bearing>20.1712349189</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 19:20</Time>
+      <Speed>0.538111282</Speed>
+      <Bearing>20.6563662702</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 19:30</Time>
+      <Speed>0.4866971822</Speed>
+      <Bearing>21.2435685951</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 19:40</Time>
+      <Speed>0.4353615947</Speed>
+      <Bearing>21.9687928891</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 19:50</Time>
+      <Speed>0.3841296418</Speed>
+      <Bearing>22.8870007863</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 20:00</Time>
+      <Speed>0.333041824</Speed>
+      <Bearing>24.0865230098</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 20:10</Time>
+      <Speed>0.2688022508</Speed>
+      <Bearing>27.1142199477</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 20:20</Time>
+      <Speed>0.1872461748</Speed>
+      <Bearing>35.6781764001</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 20:30</Time>
+      <Speed>0.1158752216</Speed>
+      <Bearing>55.8707865584</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 20:40</Time>
+      <Speed>0.0855217159</Speed>
+      <Bearing>104.9089662717</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 20:50</Time>
+      <Speed>0.1291640643</Speed>
+      <Bearing>147.5101978014</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 21:00</Time>
+      <Speed>0.2037076543</Speed>
+      <Bearing>164.0051969841</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 21:10</Time>
+      <Speed>0.2698814369</Speed>
+      <Bearing>173.9412344337</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 21:20</Time>
+      <Speed>0.3201864317</Speed>
+      <Bearing>183.7159181732</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 21:30</Time>
+      <Speed>0.3771713392</Speed>
+      <Bearing>190.6890236965</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 21:40</Time>
+      <Speed>0.4382186606</Speed>
+      <Bearing>195.7747425062</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 21:50</Time>
+      <Speed>0.501831134</Speed>
+      <Bearing>199.5923530902</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 22:00</Time>
+      <Speed>0.5671313043</Speed>
+      <Bearing>202.5392652372</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 22:10</Time>
+      <Speed>0.6170666882</Speed>
+      <Bearing>204.3909369903</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 22:20</Time>
+      <Speed>0.642686539</Speed>
+      <Bearing>205.313651719</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 22:30</Time>
+      <Speed>0.6664502568</Speed>
+      <Bearing>206.2278954589</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 22:40</Time>
+      <Speed>0.6820669632</Speed>
+      <Bearing>207.3358453484</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 22:50</Time>
+      <Speed>0.6978967574</Speed>
+      <Bearing>208.3933993593</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 23:00</Time>
+      <Speed>0.7139231508</Speed>
+      <Bearing>209.4033475081</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 23:10</Time>
+      <Speed>0.7301309385</Speed>
+      <Bearing>210.3683436247</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 23:20</Time>
+      <Speed>0.7465060999</Speed>
+      <Bearing>211.2909040315</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 23:30</Time>
+      <Speed>0.7579524927</Speed>
+      <Bearing>211.9377179195</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 23:40</Time>
+      <Speed>0.749138868</Speed>
+      <Bearing>211.622010653</Bearing>
+    </Rate>
+    <Rate>
+      <Time>05/03/2026 23:50</Time>
+      <Speed>0.7403485405</Speed>
+      <Bearing>211.2989616847</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 00:00</Time>
+      <Speed>0.7315823147</Speed>
+      <Bearing>210.9683273902</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 00:10</Time>
+      <Speed>0.7228410256</Speed>
+      <Bearing>210.629854075</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 00:20</Time>
+      <Speed>0.7141255527</Speed>
+      <Bearing>210.2832780128</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 00:30</Time>
+      <Speed>0.7020892471</Speed>
+      <Bearing>209.9472082059</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 00:40</Time>
+      <Speed>0.6766923388</Speed>
+      <Bearing>209.671444369</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 00:50</Time>
+      <Speed>0.6513276313</Speed>
+      <Bearing>209.3743371055</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 01:00</Time>
+      <Speed>0.6259971494</Speed>
+      <Bearing>209.0533307921</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 01:10</Time>
+      <Speed>0.6007032553</Speed>
+      <Bearing>208.7054481443</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 01:20</Time>
+      <Speed>0.5754487208</Speed>
+      <Bearing>208.3272003004</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 01:30</Time>
+      <Speed>0.5482636925</Speed>
+      <Bearing>208.0420549152</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 01:40</Time>
+      <Speed>0.5131998545</Speed>
+      <Bearing>208.2694246718</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 01:50</Time>
+      <Speed>0.4781300082</Speed>
+      <Bearing>208.5298987506</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 02:00</Time>
+      <Speed>0.4430563223</Speed>
+      <Bearing>208.8313529345</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 02:10</Time>
+      <Speed>0.4079817124</Speed>
+      <Bearing>209.1843709902</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 02:20</Time>
+      <Speed>0.3729101935</Speed>
+      <Bearing>209.603514956</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 02:30</Time>
+      <Speed>0.3252194148</Speed>
+      <Bearing>209.4506098242</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 02:40</Time>
+      <Speed>0.2277311973</Speed>
+      <Bearing>205.2865281111</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 02:50</Time>
+      <Speed>0.1332581274</Speed>
+      <Bearing>195.0783251804</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 03:00</Time>
+      <Speed>0.0585597255</Speed>
+      <Bearing>151.520063081</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 03:10</Time>
+      <Speed>0.0940687688</Speed>
+      <Bearing>74.1571815893</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 03:20</Time>
+      <Speed>0.184362994</Speed>
+      <Bearing>56.113640428</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 03:30</Time>
+      <Speed>0.2786438696</Speed>
+      <Bearing>49.6689818774</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 03:40</Time>
+      <Speed>0.3668646815</Speed>
+      <Bearing>44.9253021061</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 03:50</Time>
+      <Speed>0.456530484</Speed>
+      <Bearing>42.0331907956</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 04:00</Time>
+      <Speed>0.546885479</Speed>
+      <Bearing>40.0939956866</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 04:10</Time>
+      <Speed>0.6375977055</Speed>
+      <Bearing>38.7057400822</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 04:20</Time>
+      <Speed>0.728499595</Speed>
+      <Bearing>37.6635424094</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 04:30</Time>
+      <Speed>0.8023150063</Speed>
+      <Bearing>36.6146780707</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 04:40</Time>
+      <Speed>0.8079553256</Speed>
+      <Bearing>34.7043822809</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 04:50</Time>
+      <Speed>0.8144659204</Speed>
+      <Bearing>32.8237892904</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 05:00</Time>
+      <Speed>0.8218241371</Speed>
+      <Bearing>30.976092571</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 05:10</Time>
+      <Speed>0.8300054835</Speed>
+      <Bearing>29.1641044762</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 05:20</Time>
+      <Speed>0.8389839528</Speed>
+      <Bearing>27.3902474744</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 05:30</Time>
+      <Speed>0.843300454</Speed>
+      <Bearing>25.8522693134</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 05:40</Time>
+      <Speed>0.8262865127</Speed>
+      <Bearing>25.0956156848</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 05:50</Time>
+      <Speed>0.8094381004</Speed>
+      <Bearing>24.3077950979</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 06:00</Time>
+      <Speed>0.7927644889</Speed>
+      <Bearing>23.487174078</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 06:10</Time>
+      <Speed>0.7762756333</Speed>
+      <Bearing>22.632035523</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 06:20</Time>
+      <Speed>0.759982224</Speed>
+      <Bearing>21.7405778336</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 06:30</Time>
+      <Speed>0.7420667117</Speed>
+      <Bearing>20.9731552356</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 06:40</Time>
+      <Speed>0.7169326041</Speed>
+      <Bearing>20.8333376242</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 06:50</Time>
+      <Speed>0.6918183727</Speed>
+      <Bearing>20.6834568263</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 07:00</Time>
+      <Speed>0.6667245252</Speed>
+      <Bearing>20.5223881509</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 07:10</Time>
+      <Speed>0.6416516485</Speed>
+      <Bearing>20.3488332077</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 07:20</Time>
+      <Speed>0.6166004234</Speed>
+      <Bearing>20.1612851113</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 07:30</Time>
+      <Speed>0.5863866257</Speed>
+      <Bearing>20.0831940682</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 07:40</Time>
+      <Speed>0.535472232</Speed>
+      <Bearing>20.5463713726</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 07:50</Time>
+      <Speed>0.4846155714</Speed>
+      <Bearing>21.1063302421</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 08:00</Time>
+      <Speed>0.4338313831</Speed>
+      <Bearing>21.7969181968</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 08:10</Time>
+      <Speed>0.3831421873</Speed>
+      <Bearing>22.6697474781</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 08:20</Time>
+      <Speed>0.3325841656</Speed>
+      <Bearing>23.8075070415</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 08:30</Time>
+      <Speed>0.2759041376</Speed>
+      <Bearing>26.0020968455</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 08:40</Time>
+      <Speed>0.1960008577</Speed>
+      <Bearing>33.4910770958</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 08:50</Time>
+      <Speed>0.1238453754</Speed>
+      <Bearing>50.3571239042</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 09:00</Time>
+      <Speed>0.082763484</Speed>
+      <Bearing>93.7137750853</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 09:10</Time>
+      <Speed>0.1136459358</Speed>
+      <Bearing>142.0894504584</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 09:20</Time>
+      <Speed>0.1830224927</Speed>
+      <Bearing>161.8281387602</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 09:30</Time>
+      <Speed>0.2540159201</Speed>
+      <Bearing>171.5639860944</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 09:40</Time>
+      <Speed>0.3016474365</Speed>
+      <Bearing>182.0590170492</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 09:50</Time>
+      <Speed>0.356512821</Speed>
+      <Bearing>189.5112060881</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 10:00</Time>
+      <Speed>0.4157380084</Speed>
+      <Bearing>194.9074537161</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 10:10</Time>
+      <Speed>0.4776867626</Speed>
+      <Bearing>198.9294333642</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 10:20</Time>
+      <Speed>0.5414096624</Speed>
+      <Bearing>202.0146014566</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 10:30</Time>
+      <Speed>0.6011291588</Speed>
+      <Bearing>204.2730727124</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 10:40</Time>
+      <Speed>0.6406715513</Speed>
+      <Bearing>205.5372561894</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 10:50</Time>
+      <Speed>0.6652475848</Speed>
+      <Bearing>206.6727039655</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 11:00</Time>
+      <Speed>0.6798319401</Speed>
+      <Bearing>207.7551909438</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 11:10</Time>
+      <Speed>0.6946181914</Speed>
+      <Bearing>208.7914510772</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 11:20</Time>
+      <Speed>0.7095915396</Speed>
+      <Bearing>209.7838501931</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 11:30</Time>
+      <Speed>0.7247382597</Speed>
+      <Bearing>210.7346547651</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 11:40</Time>
+      <Speed>0.7400456258</Speed>
+      <Bearing>211.6460287121</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 11:50</Time>
+      <Speed>0.7409178991</Speed>
+      <Bearing>211.8125244384</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 12:00</Time>
+      <Speed>0.732114369</Speed>
+      <Bearing>211.4941831599</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 12:10</Time>
+      <Speed>0.7233339955</Speed>
+      <Bearing>211.1682722059</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 12:20</Time>
+      <Speed>0.7145775946</Speed>
+      <Bearing>210.8345340428</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 12:30</Time>
+      <Speed>0.7058460206</Speed>
+      <Bearing>210.492700445</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 12:40</Time>
+      <Speed>0.6971401676</Speed>
+      <Bearing>210.142492013</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 12:50</Time>
+      <Speed>0.6787578371</Speed>
+      <Bearing>209.8391823285</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 13:00</Time>
+      <Speed>0.6539371064</Speed>
+      <Bearing>209.554985405</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 13:10</Time>
+      <Speed>0.6291490329</Speed>
+      <Bearing>209.2485358199</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 13:20</Time>
+      <Speed>0.604395722</Speed>
+      <Bearing>208.9171375953</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 13:30</Time>
+      <Speed>0.5796796335</Speed>
+      <Bearing>208.55764461</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 13:40</Time>
+      <Speed>0.5550036597</Speed>
+      <Bearing>208.1663634505</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 13:50</Time>
+      <Speed>0.5237716856</Speed>
+      <Bearing>208.1268787342</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 14:00</Time>
+      <Speed>0.4881432967</Speed>
+      <Bearing>208.3628386121</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 14:10</Time>
+      <Speed>0.4525092115</Speed>
+      <Bearing>208.6357003191</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 14:20</Time>
+      <Speed>0.4168718538</Speed>
+      <Bearing>208.9549427443</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 14:30</Time>
+      <Speed>0.3812345556</Speed>
+      <Bearing>209.3335881264</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 14:40</Time>
+      <Speed>0.3456020251</Speed>
+      <Bearing>209.7900240404</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 14:50</Time>
+      <Speed>0.2735939193</Speed>
+      <Bearing>208.0149979451</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 15:00</Time>
+      <Speed>0.1787270993</Speed>
+      <Bearing>201.8699896966</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 15:10</Time>
+      <Speed>0.0903570556</Speed>
+      <Bearing>182.9582823328</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 15:20</Time>
+      <Speed>0.0590768787</Speed>
+      <Bearing>104.3603941215</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 15:30</Time>
+      <Speed>0.1337677468</Speed>
+      <Bearing>62.923311501</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 15:40</Time>
+      <Speed>0.2266031821</Speed>
+      <Bearing>52.9958101383</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 15:50</Time>
+      <Speed>0.3150485652</Speed>
+      <Bearing>47.5412873509</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 16:00</Time>
+      <Speed>0.4005990485</Speed>
+      <Bearing>43.7335286815</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 16:10</Time>
+      <Speed>0.4872030316</Speed>
+      <Bearing>41.2731344303</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 16:20</Time>
+      <Speed>0.5743424132</Speed>
+      <Bearing>39.5576116236</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 16:30</Time>
+      <Speed>0.6617695285</Speed>
+      <Bearing>38.2947414098</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 16:40</Time>
+      <Speed>0.7493517318</Speed>
+      <Bearing>37.3267187853</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 16:50</Time>
+      <Speed>0.7872766661</Speed>
+      <Bearing>35.8501828296</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 17:00</Time>
+      <Speed>0.7927414271</Speed>
+      <Bearing>33.9547511809</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 17:10</Time>
+      <Speed>0.799046282</Speed>
+      <Bearing>32.0884509049</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 17:20</Time>
+      <Speed>0.8061695797</Speed>
+      <Bearing>30.2544054179</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 17:30</Time>
+      <Speed>0.8140879162</Speed>
+      <Bearing>28.4553700398</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 17:40</Time>
+      <Speed>0.8227764397</Speed>
+      <Bearing>26.6937232748</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 17:50</Time>
+      <Speed>0.8165584303</Speed>
+      <Bearing>25.5526748556</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 18:00</Time>
+      <Speed>0.8001797058</Speed>
+      <Bearing>24.7830232237</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 18:10</Time>
+      <Speed>0.7839667268</Speed>
+      <Bearing>23.9818841656</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 18:20</Time>
+      <Speed>0.7679287095</Speed>
+      <Bearing>23.1476349732</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 18:30</Time>
+      <Speed>0.752075539</Speed>
+      <Bearing>22.2785736669</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 18:40</Time>
+      <Speed>0.7364178188</Speed>
+      <Bearing>21.3729188983</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 18:50</Time>
+      <Speed>0.7154646486</Speed>
+      <Bearing>20.9183700634</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 19:00</Time>
+      <Speed>0.6909014684</Speed>
+      <Bearing>20.7746522528</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 19:10</Time>
+      <Speed>0.666358251</Speed>
+      <Bearing>20.6204402947</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 19:20</Time>
+      <Speed>0.6418355219</Speed>
+      <Bearing>20.4545437256</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 19:30</Time>
+      <Speed>0.6173338891</Speed>
+      <Bearing>20.2755853691</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 19:40</Time>
+      <Speed>0.5928540603</Speed>
+      <Bearing>20.0819633317</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 19:50</Time>
+      <Speed>0.5528487719</Speed>
+      <Bearing>20.2555211326</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 20:00</Time>
+      <Speed>0.5025235313</Speed>
+      <Bearing>20.7492789567</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 20:10</Time>
+      <Speed>0.4522592838</Speed>
+      <Bearing>21.3523276797</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 20:20</Time>
+      <Speed>0.4020729716</Speed>
+      <Bearing>22.105423154</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 20:30</Time>
+      <Speed>0.3519911562</Speed>
+      <Bearing>23.0723203212</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 20:40</Time>
+      <Speed>0.3020579256</Speed>
+      <Bearing>24.3585011483</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 20:50</Time>
+      <Speed>0.2349008532</Speed>
+      <Bearing>28.4355505603</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 21:00</Time>
+      <Speed>0.1595710045</Speed>
+      <Bearing>38.6004585837</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 21:10</Time>
+      <Speed>0.0972545798</Speed>
+      <Bearing>63.8087178695</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 21:20</Time>
+      <Speed>0.084432923</Speed>
+      <Bearing>117.3459085871</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 21:30</Time>
+      <Speed>0.1357873233</Speed>
+      <Bearing>152.4810072118</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 21:40</Time>
+      <Speed>0.20820715</Speed>
+      <Bearing>165.9644753018</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 21:50</Time>
+      <Speed>0.2647173824</Speed>
+      <Bearing>176.2290409855</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 22:00</Time>
+      <Speed>0.3147576116</Speed>
+      <Bearing>185.3870615171</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 22:10</Time>
+      <Speed>0.3705433547</Speed>
+      <Bearing>191.9114966238</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 22:20</Time>
+      <Speed>0.4298244766</Speed>
+      <Bearing>196.6811902831</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 22:30</Time>
+      <Speed>0.4913208622</Speed>
+      <Bearing>200.2740229981</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 22:40</Time>
+      <Speed>0.5542810126</Speed>
+      <Bearing>203.0573489655</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 22:50</Time>
+      <Speed>0.6006599845</Speed>
+      <Bearing>204.6491103785</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 23:00</Time>
+      <Speed>0.6357141749</Speed>
+      <Bearing>205.6354634885</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 23:10</Time>
+      <Speed>0.6577845788</Speed>
+      <Bearing>206.6679713939</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 23:20</Time>
+      <Speed>0.6712432131</Speed>
+      <Bearing>207.745329533</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 23:30</Time>
+      <Speed>0.6848992776</Speed>
+      <Bearing>208.7795733846</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 23:40</Time>
+      <Speed>0.6987391368</Speed>
+      <Bearing>209.7727112977</Bearing>
+    </Rate>
+    <Rate>
+      <Time>06/03/2026 23:50</Time>
+      <Speed>0.7127500688</Speed>
+      <Bearing>210.7266856221</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 00:00</Time>
+      <Speed>0.726920206</Speed>
+      <Bearing>211.6433672146</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 00:10</Time>
+      <Speed>0.7273380968</Speed>
+      <Bearing>211.8127576495</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 00:20</Time>
+      <Speed>0.7185354413</Speed>
+      <Bearing>211.4947023845</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 00:30</Time>
+      <Speed>0.7097554825</Speed>
+      <Bearing>211.1689402904</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 00:40</Time>
+      <Speed>0.7009990356</Speed>
+      <Bearing>210.8352032674</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 00:50</Time>
+      <Speed>0.6922669548</Speed>
+      <Bearing>210.4932117769</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 01:00</Time>
+      <Speed>0.6835601354</Speed>
+      <Bearing>210.1426743076</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 01:10</Time>
+      <Speed>0.6655173731</Speed>
+      <Bearing>209.8390430737</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 01:20</Time>
+      <Speed>0.6412632262</Speed>
+      <Bearing>209.554659575</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 01:30</Time>
+      <Speed>0.617041418</Speed>
+      <Bearing>209.2480938942</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 01:40</Time>
+      <Speed>0.5928540064</Speed>
+      <Bearing>208.9166696325</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 01:50</Time>
+      <Speed>0.5687033947</Speed>
+      <Bearing>208.5572654583</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 02:00</Time>
+      <Speed>0.5445924067</Speed>
+      <Bearing>208.1662195259</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 02:10</Time>
+      <Speed>0.5132474991</Speed>
+      <Bearing>208.1241894923</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 02:20</Time>
+      <Speed>0.4770541368</Speed>
+      <Bearing>208.3560930851</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 02:30</Time>
+      <Speed>0.4408545943</Speed>
+      <Bearing>208.6258127779</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 02:40</Time>
+      <Speed>0.4046512798</Speed>
+      <Bearing>208.9435142592</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 02:50</Time>
+      <Speed>0.3684475501</Speed>
+      <Bearing>209.3233581554</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 03:00</Time>
+      <Speed>0.3322482272</Speed>
+      <Bearing>209.7856714044</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 03:10</Time>
+      <Speed>0.2610667726</Speed>
+      <Bearing>207.8929858522</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 03:20</Time>
+      <Speed>0.1680874167</Speed>
+      <Bearing>201.2396607096</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 03:30</Time>
+      <Speed>0.0826467824</Speed>
+      <Bearing>179.7726282944</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 03:40</Time>
+      <Speed>0.062137493</Speed>
+      <Bearing>98.0167265322</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 03:50</Time>
+      <Speed>0.1389928075</Speed>
+      <Bearing>61.991621091</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 04:00</Time>
+      <Speed>0.2306039683</Speed>
+      <Bearing>52.8805105875</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 04:10</Time>
+      <Speed>0.3164301053</Speed>
+      <Bearing>47.6308979752</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 04:20</Time>
+      <Speed>0.3985741085</Speed>
+      <Bearing>43.8550985667</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 04:30</Time>
+      <Speed>0.4817644119</Speed>
+      <Bearing>41.3769781088</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 04:40</Time>
+      <Speed>0.5654986928</Speed>
+      <Bearing>39.6309587701</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 04:50</Time>
+      <Speed>0.6495311484</Speed>
+      <Bearing>38.336050871</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 05:00</Time>
+      <Speed>0.7337279784</Speed>
+      <Bearing>37.3379515819</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 05:10</Time>
+      <Speed>0.769994579</Speed>
+      <Bearing>35.8533006776</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 05:20</Time>
+      <Speed>0.7749302318</Speed>
+      <Bearing>33.9614368908</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 05:30</Time>
+      <Speed>0.7806844985</Speed>
+      <Bearing>32.0967185397</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 05:40</Time>
+      <Speed>0.7872375103</Speed>
+      <Bearing>30.2623479144</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 05:50</Time>
+      <Speed>0.7945676065</Speed>
+      <Bearing>28.4611783238</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 06:00</Time>
+      <Speed>0.8026516198</Speed>
+      <Bearing>26.695701706</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 06:10</Time>
+      <Speed>0.796533039</Speed>
+      <Bearing>25.5520711697</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 06:20</Time>
+      <Speed>0.7807274892</Speed>
+      <Bearing>24.7816578622</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 06:30</Time>
+      <Speed>0.765084253</Speed>
+      <Bearing>23.980098539</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 06:40</Time>
+      <Speed>0.7496122214</Speed>
+      <Bearing>23.1458165183</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 06:50</Time>
+      <Speed>0.7343209201</Speed>
+      <Bearing>22.2771607833</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 07:00</Time>
+      <Speed>0.7192205547</Speed>
+      <Bearing>21.3724062857</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 07:10</Time>
+      <Speed>0.6988286659</Speed>
+      <Bearing>20.9183700192</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 07:20</Time>
+      <Speed>0.674831579</Speed>
+      <Bearing>20.7746522054</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 07:30</Time>
+      <Speed>0.6508543465</Speed>
+      <Bearing>20.6204402438</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 07:40</Time>
+      <Speed>0.6268974814</Speed>
+      <Bearing>20.4545436708</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 07:50</Time>
+      <Speed>0.6029615775</Speed>
+      <Bearing>20.2755853099</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 08:00</Time>
+      <Speed>0.579047326</Speed>
+      <Bearing>20.0819632675</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 08:10</Time>
+      <Speed>0.5396113396</Speed>
+      <Bearing>20.252363705</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 08:20</Time>
+      <Speed>0.4898566707</Speed>
+      <Bearing>20.7409645375</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 08:30</Time>
+      <Speed>0.4401610473</Speed>
+      <Bearing>21.339417294</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 08:40</Time>
+      <Speed>0.3905409745</Speed>
+      <Bearing>22.0894265502</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 08:50</Time>
+      <Speed>0.341022522</Speed>
+      <Bearing>23.0567228737</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 09:00</Time>
+      <Speed>0.2916493776</Speed>
+      <Bearing>24.3511092161</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 09:10</Time>
+      <Speed>0.2262749153</Speed>
+      <Bearing>28.4654328628</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 09:20</Time>
+      <Speed>0.1534851663</Speed>
+      <Bearing>38.7413627308</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 09:30</Time>
+      <Speed>0.0935312716</Speed>
+      <Bearing>64.285102727</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 09:40</Time>
+      <Speed>0.0820767211</Speed>
+      <Bearing>117.9570724024</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 09:50</Time>
+      <Speed>0.1322431078</Speed>
+      <Bearing>152.6568097953</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 10:00</Time>
+      <Speed>0.202405929</Speed>
+      <Bearing>165.9905324714</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 10:10</Time>
+      <Speed>0.2574531328</Speed>
+      <Bearing>176.2593647701</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 10:20</Time>
+      <Speed>0.3065484107</Speed>
+      <Bearing>185.4335973961</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 10:30</Time>
+      <Speed>0.3612448038</Speed>
+      <Bearing>191.953617466</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 10:40</Time>
+      <Speed>0.4193373713</Speed>
+      <Bearing>196.7117637347</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 10:50</Time>
+      <Speed>0.4795769813</Speed>
+      <Bearing>200.2914552504</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 11:00</Time>
+      <Speed>0.541232531</Speed>
+      <Bearing>203.0621118376</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 11:10</Time>
+      <Speed>0.5916826332</Speed>
+      <Bearing>204.7245314675</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 11:20</Time>
+      <Speed>0.6344482823</Speed>
+      <Bearing>205.8018344133</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 11:30</Time>
+      <Speed>0.6527928745</Speed>
+      <Bearing>206.880839596</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 11:40</Time>
+      <Speed>0.6651684765</Speed>
+      <Bearing>207.9448114714</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 11:50</Time>
+      <Speed>0.6777344899</Speed>
+      <Bearing>208.969169827</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 12:00</Time>
+      <Speed>0.6904785884</Speed>
+      <Bearing>209.9555757019</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 12:10</Time>
+      <Speed>0.7033892011</Speed>
+      <Bearing>210.9056513523</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 12:20</Time>
+      <Speed>0.7164554738</Speed>
+      <Bearing>211.8209739974</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 12:30</Time>
+      <Speed>0.7120328966</Speed>
+      <Bearing>211.7500620941</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 12:40</Time>
+      <Speed>0.7032354977</Speed>
+      <Bearing>211.4307551899</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 12:50</Time>
+      <Speed>0.6944604966</Speed>
+      <Bearing>211.1035447268</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 13:00</Time>
+      <Speed>0.6857087155</Speed>
+      <Bearing>210.768149056</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 13:10</Time>
+      <Speed>0.6769810168</Speed>
+      <Bearing>210.4242741677</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 13:20</Time>
+      <Speed>0.6682783055</Speed>
+      <Bearing>210.0716130928</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 13:30</Time>
+      <Speed>0.6475723951</Speed>
+      <Bearing>209.7836370951</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 13:40</Time>
+      <Speed>0.6238895581</Speed>
+      <Bearing>209.494832311</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 13:50</Time>
+      <Speed>0.6002391203</Speed>
+      <Bearing>209.1834186596</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 14:00</Time>
+      <Speed>0.5766231546</Speed>
+      <Bearing>208.8466586075</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 14:10</Time>
+      <Speed>0.5530440833</Speed>
+      <Bearing>208.4813579458</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 14:20</Time>
+      <Speed>0.5295047538</Speed>
+      <Bearing>208.083767355</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 14:30</Time>
+      <Speed>0.4954010114</Speed>
+      <Bearing>208.1642423273</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 14:40</Time>
+      <Speed>0.45864272</Speed>
+      <Bearing>208.398924265</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 14:50</Time>
+      <Speed>0.4218781838</Speed>
+      <Bearing>208.6742301759</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 15:00</Time>
+      <Speed>0.3851099562</Speed>
+      <Bearing>209.001812528</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 15:10</Time>
+      <Speed>0.3483416707</Speed>
+      <Bearing>209.3982427788</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 15:20</Time>
+      <Speed>0.3115786783</Speed>
+      <Bearing>209.887906963</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 15:30</Time>
+      <Speed>0.2301394545</Speed>
+      <Bearing>206.7717369416</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 15:40</Time>
+      <Speed>0.1398257988</Speed>
+      <Bearing>197.960784863</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 15:50</Time>
+      <Speed>0.0630478829</Speed>
+      <Bearing>163.9704313024</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 16:00</Time>
+      <Speed>0.0788028215</Speed>
+      <Bearing>81.4062192527</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 16:10</Time>
+      <Speed>0.1619573597</Speed>
+      <Bearing>58.7149288106</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 16:20</Time>
+      <Speed>0.2530026461</Speed>
+      <Bearing>51.8201394824</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 16:30</Time>
+      <Speed>0.3334365918</Speed>
+      <Bearing>46.8298501412</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 16:40</Time>
+      <Speed>0.4124514442</Speed>
+      <Bearing>43.4014430696</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 16:50</Time>
+      <Speed>0.4923755584</Speed>
+      <Bearing>41.0812346536</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 17:00</Time>
+      <Speed>0.5727898249</Speed>
+      <Bearing>39.4110122644</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 17:10</Time>
+      <Speed>0.653479499</Speed>
+      <Bearing>38.1526437266</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 17:20</Time>
+      <Speed>0.7343237297</Speed>
+      <Bearing>37.1709721652</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 17:30</Time>
+      <Speed>0.753576224</Speed>
+      <Bearing>35.4770868754</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 17:40</Time>
+      <Speed>0.7581449968</Speed>
+      <Bearing>33.593690257</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 17:50</Time>
+      <Speed>0.7635074981</Speed>
+      <Bearing>31.7360520216</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 18:00</Time>
+      <Speed>0.7696452462</Speed>
+      <Bearing>29.9073862432</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 18:10</Time>
+      <Speed>0.7765379867</Speed>
+      <Bearing>28.1105746378</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 18:20</Time>
+      <Speed>0.7841639585</Speed>
+      <Bearing>26.3481522305</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 18:30</Time>
+      <Speed>0.7735026633</Speed>
+      <Bearing>25.3995875983</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 18:40</Time>
+      <Speed>0.7582998597</Speed>
+      <Bearing>24.6223376656</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 18:50</Time>
+      <Speed>0.7432576143</Speed>
+      <Bearing>23.8139999305</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 19:00</Time>
+      <Speed>0.7283846104</Speed>
+      <Bearing>22.9730315591</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 19:10</Time>
+      <Speed>0.7136901402</Speed>
+      <Bearing>22.0978204699</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 19:20</Time>
+      <Speed>0.699184146</Speed>
+      <Bearing>21.1866862296</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 19:30</Time>
+      <Speed>0.6775495774</Speed>
+      <Bearing>20.8904142291</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 19:40</Time>
+      <Speed>0.6541209664</Speed>
+      <Bearing>20.7446849325</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 19:50</Time>
+      <Speed>0.630712196</Speed>
+      <Bearing>20.5882367726</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 20:00</Time>
+      <Speed>0.6073237818</Speed>
+      <Bearing>20.419844599</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 20:10</Time>
+      <Speed>0.5839563207</Speed>
+      <Bearing>20.2380896051</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 20:20</Time>
+      <Speed>0.5606105087</Speed>
+      <Bearing>20.0413195907</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 20:30</Time>
+      <Speed>0.5165685461</Speed>
+      <Bearing>20.338366844</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 20:40</Time>
+      <Speed>0.4673933539</Speed>
+      <Bearing>20.841007279</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 20:50</Time>
+      <Speed>0.4182779502</Speed>
+      <Bearing>21.461187903</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 21:00</Time>
+      <Speed>0.369239887</Speed>
+      <Bearing>22.2455561777</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 21:10</Time>
+      <Speed>0.3203074195</Speed>
+      <Bearing>23.2690338153</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 21:20</Time>
+      <Speed>0.2715290695</Speed>
+      <Bearing>24.6598479988</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 21:30</Time>
+      <Speed>0.2032013939</Speed>
+      <Bearing>29.9983880046</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 21:40</Time>
+      <Speed>0.1343176789</Speed>
+      <Bearing>42.2446348217</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 21:50</Time>
+      <Speed>0.0822878222</Speed>
+      <Bearing>73.8005203837</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 22:00</Time>
+      <Speed>0.086297002</Speed>
+      <Bearing>128.2682410164</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 22:10</Time>
+      <Speed>0.1415456002</Speed>
+      <Bearing>156.4741045535</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 22:20</Time>
+      <Speed>0.2109538531</Speed>
+      <Bearing>167.6109843757</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 22:30</Time>
+      <Speed>0.2592503353</Speed>
+      <Bearing>178.3989093459</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 22:40</Time>
+      <Speed>0.3087346794</Speed>
+      <Bearing>186.9654868032</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 22:50</Time>
+      <Speed>0.3631382559</Speed>
+      <Bearing>193.0657482737</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 23:00</Time>
+      <Speed>0.4205378009</Speed>
+      <Bearing>197.5370098867</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 23:10</Time>
+      <Speed>0.4798431965</Speed>
+      <Bearing>200.9167539608</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 23:20</Time>
+      <Speed>0.5404129901</Speed>
+      <Bearing>203.5441307653</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 23:30</Time>
+      <Speed>0.5918694758</Speed>
+      <Bearing>205.0117738521</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 23:40</Time>
+      <Speed>0.6373759882</Speed>
+      <Bearing>206.1106700988</Bearing>
+    </Rate>
+    <Rate>
+      <Time>07/03/2026 23:50</Time>
+      <Speed>0.6484921257</Speed>
+      <Bearing>207.1962306874</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 00:00</Time>
+      <Speed>0.6598026818</Speed>
+      <Bearing>208.2443882377</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 00:10</Time>
+      <Speed>0.6712960036</Speed>
+      <Bearing>209.2564921142</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 00:20</Time>
+      <Speed>0.6829610655</Speed>
+      <Bearing>210.2338819143</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 00:30</Time>
+      <Speed>0.6947874563</Speed>
+      <Bearing>211.177880409</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 00:40</Time>
+      <Speed>0.7046786252</Speed>
+      <Bearing>211.9690642364</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 00:50</Time>
+      <Speed>0.6958671163</Speed>
+      <Bearing>211.6555055137</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 01:00</Time>
+      <Speed>0.6870769949</Speed>
+      <Bearing>211.3340919698</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 01:10</Time>
+      <Speed>0.6783090554</Speed>
+      <Bearing>211.0045388926</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 01:20</Time>
+      <Speed>0.6695641312</Speed>
+      <Bearing>210.6665487727</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 01:30</Time>
+      <Speed>0.6608430978</Speed>
+      <Bearing>210.3198106594</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 01:40</Time>
+      <Speed>0.6506996576</Speed>
+      <Bearing>209.9735982926</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 01:50</Time>
+      <Speed>0.6275596483</Speed>
+      <Bearing>209.6989633794</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 02:00</Time>
+      <Speed>0.6044504652</Speed>
+      <Bearing>209.4034741559</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 02:10</Time>
+      <Speed>0.5813739305</Speed>
+      <Bearing>209.0846838534</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 02:20</Time>
+      <Speed>0.5583321636</Speed>
+      <Bearing>208.7397505414</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 02:30</Time>
+      <Speed>0.5353276433</Speed>
+      <Bearing>208.3653547371</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 02:40</Time>
+      <Speed>0.5109267387</Speed>
+      <Bearing>208.0190332705</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 02:50</Time>
+      <Speed>0.4736115032</Speed>
+      <Bearing>208.2257112751</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 03:00</Time>
+      <Speed>0.4362882114</Speed>
+      <Bearing>208.4674746831</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 03:10</Time>
+      <Speed>0.3989588579</Speed>
+      <Bearing>208.7541881622</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 03:20</Time>
+      <Speed>0.3616262626</Speed>
+      <Bearing>209.0997912159</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 03:30</Time>
+      <Speed>0.3242945462</Speed>
+      <Bearing>209.5246404935</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 03:40</Time>
+      <Speed>0.2815709647</Speed>
+      <Bearing>209.6662651176</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 03:50</Time>
+      <Speed>0.1910913095</Speed>
+      <Bearing>204.5819691402</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 04:00</Time>
+      <Speed>0.1047815818</Speed>
+      <Bearing>190.8043229857</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 04:10</Time>
+      <Speed>0.0514483928</Speed>
+      <Bearing>128.6311678447</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 04:20</Time>
+      <Speed>0.1072102084</Speed>
+      <Bearing>68.8733589917</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 04:30</Time>
+      <Speed>0.1936371264</Speed>
+      <Bearing>55.6139120262</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 04:40</Time>
+      <Speed>0.2821746622</Speed>
+      <Bearing>50.3982532069</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 04:50</Time>
+      <Speed>0.3566915617</Speed>
+      <Bearing>45.7582463854</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 05:00</Time>
+      <Speed>0.432644491</Speed>
+      <Bearing>42.7352531746</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 05:10</Time>
+      <Speed>0.5093498212</Speed>
+      <Bearing>40.6194007976</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 05:20</Time>
+      <Speed>0.5864762726</Speed>
+      <Bearing>39.0588972928</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 05:30</Time>
+      <Speed>0.6638451882</Speed>
+      <Bearing>37.8615915445</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 05:40</Time>
+      <Speed>0.7339021245</Speed>
+      <Bearing>36.809537044</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 05:50</Time>
+      <Speed>0.7373897861</Speed>
+      <Bearing>34.9151935123</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 06:00</Time>
+      <Speed>0.741660636</Speed>
+      <Bearing>33.0419879905</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 06:10</Time>
+      <Speed>0.7466993581</Speed>
+      <Bearing>31.1934139379</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 06:20</Time>
+      <Speed>0.7524886662</Speed>
+      <Bearing>29.3726713071</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 06:30</Time>
+      <Speed>0.759009542</Speed>
+      <Bearing>27.5826427751</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 06:40</Time>
+      <Speed>0.7640049699</Speed>
+      <Bearing>25.9258381429</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 06:50</Time>
+      <Speed>0.749267085</Speed>
+      <Bearing>25.1684588602</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 07:00</Time>
+      <Speed>0.734680753</Speed>
+      <Bearing>24.3813848825</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 07:10</Time>
+      <Speed>0.7202539463</Speed>
+      <Bearing>23.5631690415</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 07:20</Time>
+      <Speed>0.7059951861</Speed>
+      <Bearing>22.7122997721</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 07:30</Time>
+      <Speed>0.6919135785</Speed>
+      <Bearing>21.8272017346</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 07:40</Time>
+      <Speed>0.6771106934</Speed>
+      <Bearing>20.9866221138</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 07:50</Time>
+      <Speed>0.654232312</Speed>
+      <Bearing>20.8477547664</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 08:00</Time>
+      <Speed>0.6313733491</Speed>
+      <Bearing>20.6989282765</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 08:10</Time>
+      <Speed>0.6085342598</Speed>
+      <Bearing>20.5390336823</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 08:20</Time>
+      <Speed>0.5857155693</Speed>
+      <Bearing>20.3667914044</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 08:30</Time>
+      <Speed>0.5629178871</Speed>
+      <Bearing>20.1807172018</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 08:40</Time>
+      <Speed>0.5375519391</Speed>
+      <Bearing>20.0390905142</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 08:50</Time>
+      <Speed>0.4889110728</Speed>
+      <Bearing>20.4725029329</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 09:00</Time>
+      <Speed>0.4403197585</Speed>
+      <Bearing>21.001087786</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 09:10</Time>
+      <Speed>0.3917905598</Speed>
+      <Bearing>21.6600838967</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 09:20</Time>
+      <Speed>0.3433431166</Speed>
+      <Bearing>22.5044824092</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 09:30</Time>
+      <Speed>0.295009914</Speed>
+      <Bearing>23.6250171054</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 09:40</Time>
+      <Speed>0.244500431</Speed>
+      <Bearing>25.5032536383</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 09:50</Time>
+      <Speed>0.1745001142</Speed>
+      <Bearing>32.7766401983</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 10:00</Time>
+      <Speed>0.1109330988</Speed>
+      <Bearing>48.9647986656</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 10:10</Time>
+      <Speed>0.0729069684</Speed>
+      <Bearing>90.7746766566</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 10:20</Time>
+      <Speed>0.0971880663</Speed>
+      <Bearing>140.2570696456</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 10:30</Time>
+      <Speed>0.1570473695</Speed>
+      <Bearing>160.9008577784</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 10:40</Time>
+      <Speed>0.2224455266</Speed>
+      <Bearing>170.3303055426</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 10:50</Time>
+      <Speed>0.2657297634</Speed>
+      <Bearing>181.3391344444</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 11:00</Time>
+      <Speed>0.3159454223</Speed>
+      <Bearing>189.0603310899</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 11:10</Time>
+      <Speed>0.3702626151</Speed>
+      <Bearing>194.589429802</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 11:20</Time>
+      <Speed>0.4271016075</Speed>
+      <Bearing>198.6735402477</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 11:30</Time>
+      <Speed>0.4855619938</Speed>
+      <Bearing>201.7842906445</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 11:40</Time>
+      <Speed>0.5438446195</Speed>
+      <Bearing>204.1218540769</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 11:50</Time>
+      <Speed>0.5913125441</Speed>
+      <Bearing>205.2326553651</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 12:00</Time>
+      <Speed>0.6314737193</Speed>
+      <Bearing>206.2191113453</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 12:10</Time>
+      <Speed>0.6414878329</Speed>
+      <Bearing>207.2938836419</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 12:20</Time>
+      <Speed>0.6516902003</Speed>
+      <Bearing>208.3348089692</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 12:30</Time>
+      <Speed>0.6620704224</Speed>
+      <Bearing>209.342924059</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 12:40</Time>
+      <Speed>0.6726185995</Speed>
+      <Bearing>210.3192751944</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 12:50</Time>
+      <Speed>0.6833253187</Speed>
+      <Bearing>211.26491039</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 13:00</Time>
+      <Speed>0.6902346028</Speed>
+      <Bearing>211.9381463421</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 13:10</Time>
+      <Speed>0.6814262548</Speed>
+      <Bearing>211.6241933943</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 13:20</Time>
+      <Speed>0.6726389135</Speed>
+      <Bearing>211.3022094805</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 13:30</Time>
+      <Speed>0.6638733755</Speed>
+      <Bearing>210.9718964703</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 13:40</Time>
+      <Speed>0.6551304781</Speed>
+      <Bearing>210.6329424524</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 13:50</Time>
+      <Speed>0.6464111018</Speed>
+      <Bearing>210.2850210159</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 14:00</Time>
+      <Speed>0.6349353335</Speed>
+      <Bearing>209.9469558286</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 14:10</Time>
+      <Speed>0.6123642662</Speed>
+      <Bearing>209.6700988405</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 14:20</Time>
+      <Speed>0.589823894</Speed>
+      <Bearing>209.3722309542</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 14:30</Time>
+      <Speed>0.5673160223</Speed>
+      <Bearing>209.0508890175</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 14:40</Time>
+      <Speed>0.5448427508</Speed>
+      <Bearing>208.7032124616</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 14:50</Time>
+      <Speed>0.5224065351</Speed>
+      <Bearing>208.3258605394</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 15:00</Time>
+      <Speed>0.4969112039</Speed>
+      <Bearing>208.0373178108</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 15:10</Time>
+      <Speed>0.4590310782</Speed>
+      <Bearing>208.2422199748</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 15:20</Time>
+      <Speed>0.4211426055</Speed>
+      <Bearing>208.4837050152</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 15:30</Time>
+      <Speed>0.3832478093</Speed>
+      <Bearing>208.7726416726</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 15:40</Time>
+      <Speed>0.345349603</Speed>
+      <Bearing>209.124671212</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 15:50</Time>
+      <Speed>0.3074523384</Speed>
+      <Bearing>209.563145272</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 16:00</Time>
+      <Speed>0.2592368123</Speed>
+      <Bearing>209.2660593194</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 16:10</Time>
+      <Speed>0.1707908708</Speed>
+      <Bearing>203.299836648</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 16:20</Time>
+      <Speed>0.0880221124</Speed>
+      <Bearing>185.4740908068</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 16:30</Time>
+      <Speed>0.0539832167</Speed>
+      <Bearing>109.9536082719</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 16:40</Time>
+      <Speed>0.1210114533</Speed>
+      <Bearing>65.2134106288</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 16:50</Time>
+      <Speed>0.2071521713</Speed>
+      <Bearing>54.6525271819</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 17:00</Time>
+      <Speed>0.2922538144</Speed>
+      <Bearing>49.8648199855</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 17:10</Time>
+      <Speed>0.3635840121</Speed>
+      <Bearing>45.5190255095</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 17:20</Time>
+      <Speed>0.4362256202</Speed>
+      <Bearing>42.6103536718</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 17:30</Time>
+      <Speed>0.5095783217</Speed>
+      <Bearing>40.5360448563</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 17:40</Time>
+      <Speed>0.5833391868</Speed>
+      <Bearing>38.9852003391</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 17:50</Time>
+      <Speed>0.6573400299</Speed>
+      <Bearing>37.7829779958</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 18:00</Time>
+      <Speed>0.7171614712</Speed>
+      <Bearing>36.6205392325</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 18:10</Time>
+      <Speed>0.7202087932</Speed>
+      <Bearing>34.7331771348</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 18:20</Time>
+      <Speed>0.7240157007</Speed>
+      <Bearing>32.8650316059</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 18:30</Time>
+      <Speed>0.7285684376</Speed>
+      <Bearing>31.0196256166</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 18:40</Time>
+      <Speed>0.733851289</Speed>
+      <Bearing>29.2002109353</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 18:50</Time>
+      <Speed>0.7398467977</Speed>
+      <Bearing>27.4097418105</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 19:00</Time>
+      <Speed>0.7422963932</Speed>
+      <Bearing>25.8511482224</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 19:10</Time>
+      <Speed>0.7281470079</Speed>
+      <Bearing>25.0898309592</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 19:20</Time>
+      <Speed>0.7141466429</Speed>
+      <Bearing>24.2990572747</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 19:30</Time>
+      <Speed>0.7003030114</Speed>
+      <Bearing>23.4774232999</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 19:40</Time>
+      <Speed>0.6866243458</Speed>
+      <Bearing>22.6234658687</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 19:50</Time>
+      <Speed>0.6731194318</Speed>
+      <Bearing>21.7356636051</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 20:00</Time>
+      <Speed>0.6579823283</Speed>
+      <Bearing>20.9731549275</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 20:10</Time>
+      <Speed>0.6356712387</Speed>
+      <Bearing>20.8333372944</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 20:20</Time>
+      <Speed>0.6133795064</Speed>
+      <Bearing>20.6834564723</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 20:30</Time>
+      <Speed>0.5911075813</Speed>
+      <Bearing>20.5223877699</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 20:40</Time>
+      <Speed>0.5688559829</Speed>
+      <Bearing>20.3488327967</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 20:50</Time>
+      <Speed>0.5466253145</Speed>
+      <Bearing>20.1612846665</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 21:00</Time>
+      <Speed>0.5192379509</Speed>
+      <Bearing>20.077671638</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 21:10</Time>
+      <Speed>0.4711721029</Speed>
+      <Bearing>20.5132750291</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 21:20</Time>
+      <Speed>0.4231550678</Speed>
+      <Bearing>21.047230264</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 21:30</Time>
+      <Speed>0.3751995294</Speed>
+      <Bearing>21.7171181674</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 21:40</Time>
+      <Speed>0.3273255763</Speed>
+      <Bearing>22.5823582354</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 21:50</Time>
+      <Speed>0.2795669993</Speed>
+      <Bearing>23.7426478666</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 22:00</Time>
+      <Speed>0.2277165355</Speed>
+      <Bearing>26.0472391003</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 22:10</Time>
+      <Speed>0.1606502988</Speed>
+      <Bearing>33.9382369891</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 22:20</Time>
+      <Speed>0.1007700872</Speed>
+      <Bearing>51.9947743645</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 22:30</Time>
+      <Speed>0.0697255676</Speed>
+      <Bearing>97.5118277799</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 22:40</Time>
+      <Speed>0.0994899065</Speed>
+      <Bearing>143.7240667303</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 22:50</Time>
+      <Speed>0.1588489617</Speed>
+      <Bearing>162.1779137517</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 23:00</Time>
+      <Speed>0.219412817</Speed>
+      <Bearing>171.6302066965</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 23:10</Time>
+      <Speed>0.2626996832</Speed>
+      <Bearing>182.2902049488</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 23:20</Time>
+      <Speed>0.312390034</Speed>
+      <Bearing>189.7499450492</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 23:30</Time>
+      <Speed>0.3658638485</Speed>
+      <Bearing>195.0948044771</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 23:40</Time>
+      <Speed>0.4216666245</Speed>
+      <Bearing>199.0488045648</Bearing>
+    </Rate>
+    <Rate>
+      <Time>08/03/2026 23:50</Time>
+      <Speed>0.4789695757</Speed>
+      <Bearing>202.0656250968</Bearing>
+    </Rate>
+  </Rates>
+</Stream>
